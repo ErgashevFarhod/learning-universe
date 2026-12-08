@@ -1,0 +1,57 @@
+{
+  "errors": [],
+  "checks": {
+    "principleInteraction": true,
+    "bookRuntime": true,
+    "syntaxError": true,
+    "stop": true,
+    "infiniteLoopTimeout": true,
+    "phoneRuntime": true,
+    "mobileTask": true
+  },
+  "views": [
+    {
+      "width": 1280,
+      "lang": "ru",
+      "pdfPages": 10,
+      "practice": 5,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "pdfPages": 10,
+      "practice": 5,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "pdfPages": 10,
+      "practice": 5,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "pdfPages": 10,
+      "practice": 5,
+      "overflow": false
+    }
+  ],
+  "tests": {
+    "backend": 47,
+    "frontend": 50,
+    "build": "passed",
+    "django_check": "passed",
+    "migrations": "no changes",
+    "course_python_fixtures": 37,
+    "task_solutions": 2
+  },
+  "limits": [
+    "No embedded video or transcript",
+    "Browser runtime, no automatic grading",
+    "input() unsupported",
+    "Native UZ/classroom acceptance pending"
+  ]
+}

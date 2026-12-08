@@ -1,0 +1,18 @@
+{
+  "ctrlUndo": true,
+  "cmdUndo": true,
+  "cmdShiftRedo": true,
+  "ctrlShiftDuplicate": true,
+  "cmdShiftDuplicate": true,
+  "optionClick": true,
+  "parallelTyping": true,
+  "parallelTextInsertion": true,
+  "parallelBackspace": true,
+  "escapeClears": true,
+  "emmetPreserved": true,
+  "previewPreserved": true,
+  "tabIndent": true,
+  "escapeTab": true,
+  "mobile320": true,
+  "errors": []
+}

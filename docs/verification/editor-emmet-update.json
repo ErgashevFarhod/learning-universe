@@ -1,0 +1,13 @@
+{
+  "bareH1": true,
+  "inputDefaults": true,
+  "inputEmail": true,
+  "doctype": true,
+  "bodyCaret": true,
+  "textNodeSuggestion": true,
+  "spaceKeepsText": true,
+  "attributes": true,
+  "mobile320": true,
+  "clickAccepts": true,
+  "errors": []
+}

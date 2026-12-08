@@ -1,0 +1,118 @@
+{
+  "date": "2026-11-02",
+  "results": [
+    {
+      "number": 17,
+      "slug": "python-17-dictionaries",
+      "checks": [
+        "all theory sections render",
+        "all optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 18,
+      "slug": "python-18-sets-collections",
+      "checks": [
+        "all theory sections render",
+        "all optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 19,
+      "slug": "python-19-args-kwargs",
+      "checks": [
+        "all theory sections render",
+        "all optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 20,
+      "slug": "python-20-modules-import",
+      "checks": [
+        "all theory sections render",
+        "all optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 21,
+      "slug": "python-21-try-except",
+      "checks": [
+        "all theory sections render",
+        "all optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 22,
+      "slug": "python-22-else-finally-raise",
+      "checks": [
+        "all theory sections render",
+        "all optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 23,
+      "slug": "python-23-files-json",
+      "checks": [
+        "all theory sections render",
+        "all optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    }
+  ],
+  "errors": []
+}

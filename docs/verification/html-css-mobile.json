@@ -1,0 +1,214 @@
+{
+  "ru": [
+    {
+      "slug": "html-document",
+      "page": 320,
+      "screens": 11,
+      "viewport": 320
+    },
+    {
+      "slug": "html-text",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "html-links",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "html-paths",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "html-tables",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "html-forms",
+      "page": 320,
+      "screens": 14,
+      "viewport": 320
+    },
+    {
+      "slug": "css-start",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "css-selectors",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "css-colors",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "css-typography",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "css-box-model",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "css-display",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "css-flexbox",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "css-position",
+      "page": 320,
+      "screens": 11,
+      "viewport": 320
+    },
+    {
+      "slug": "css-responsive",
+      "page": 320,
+      "screens": 12,
+      "viewport": 320
+    },
+    {
+      "slug": "html-css-project",
+      "page": 320,
+      "screens": 14,
+      "viewport": 320
+    }
+  ],
+  "uz": [
+    {
+      "slug": "html-document",
+      "language": "uz",
+      "page": 390,
+      "screens": 11,
+      "viewport": 390
+    },
+    {
+      "slug": "html-text",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "html-links",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "html-paths",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "html-tables",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "html-forms",
+      "language": "uz",
+      "page": 390,
+      "screens": 14,
+      "viewport": 390
+    },
+    {
+      "slug": "css-start",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "css-selectors",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "css-colors",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "css-typography",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "css-box-model",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "css-display",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "css-flexbox",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "css-position",
+      "language": "uz",
+      "page": 390,
+      "screens": 11,
+      "viewport": 390
+    },
+    {
+      "slug": "css-responsive",
+      "language": "uz",
+      "page": 390,
+      "screens": 12,
+      "viewport": 390
+    },
+    {
+      "slug": "html-css-project",
+      "language": "uz",
+      "page": 390,
+      "screens": 14,
+      "viewport": 390
+    }
+  ]
+}

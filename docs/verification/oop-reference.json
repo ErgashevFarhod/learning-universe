@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-01",
+  "browser": "Google Chrome",
+  "source": "live Vite/Django/SQLite",
+  "checks": [
+    "RU:24 entries",
+    "8 sections",
+    "all entries collapsed by default",
+    "__str__:expected output visible",
+    "Python is shown as text, no HTML iframe",
+    "desktop:code/output side by side",
+    "copy changes to checkmark",
+    "clipboard receives Python code",
+    "method filter:3 entries",
+    "search finds AttributeError",
+    "empty search state",
+    "deep link opens requested topic only",
+    "topic links to lesson43",
+    "UZ:24 entries",
+    "UZ controls translated",
+    "mobile:output stacked below code",
+    "320px:no page horizontal overflow",
+    "Python indentation/identifiers preserved without forced wrapping",
+    "no browser runtime errors"
+  ],
+  "errors": []
+}

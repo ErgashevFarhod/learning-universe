@@ -1,0 +1,30 @@
+{
+  "groups": {
+    "html": [
+      "Документ",
+      "Текст",
+      "Списки и ссылки",
+      "Пути и изображения",
+      "Таблицы",
+      "Формы"
+    ],
+    "css": [
+      "Правила и селекторы",
+      "Цвет и фон",
+      "Текст и шрифты",
+      "Блочная модель",
+      "Раскладка",
+      "Flexbox",
+      "Состояния и движение",
+      "Адаптивность"
+    ]
+  },
+  "errors": [],
+  "multilineSources": true,
+  "tabFourSpaces": true,
+  "shiftTab": true,
+  "escapeTabExit": true,
+  "tagCompletion": true,
+  "cssCompletion": true,
+  "mobile320": true
+}

@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-02",
+  "checks": [
+    "lesson2 has 13 theory sections",
+    "all lesson2 pairs initially closed",
+    "real Pyodide consumes two stdin lines",
+    "each run resets stdin queue",
+    "exhaustion produces actual EOFError",
+    "EOF has localized recovery explanation",
+    "Unicode stdin survives worker",
+    "empty input line differs from EOF",
+    "input drafts survive RU/UZ",
+    "lesson2 UZ320 no page overflow",
+    "no browser runtime errors"
+  ],
+  "errors": []
+}

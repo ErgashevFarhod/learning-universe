@@ -1,0 +1,323 @@
+{
+  "results": [
+    {
+      "lang": "ru",
+      "width": 1440,
+      "lesson": 43,
+      "theory": 15,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 97,
+      "analysisX": 783.546875,
+      "codeY": 273.375,
+      "analysisY": 273.375,
+      "overflow": false
+    },
+    {
+      "lang": "ru",
+      "width": 1440,
+      "lesson": 43,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lang": "ru",
+      "width": 1440,
+      "lesson": 44,
+      "theory": 17,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 97,
+      "analysisX": 783.546875,
+      "codeY": 231.40625,
+      "analysisY": 231.40625,
+      "overflow": false
+    },
+    {
+      "lang": "ru",
+      "width": 1440,
+      "lesson": 44,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lang": "ru",
+      "width": 1440,
+      "lesson": 45,
+      "theory": 16,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 97,
+      "analysisX": 783.546875,
+      "codeY": 153.515625,
+      "analysisY": 153.515625,
+      "overflow": false
+    },
+    {
+      "lang": "ru",
+      "width": 1440,
+      "lesson": 45,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lang": "ru",
+      "width": 320,
+      "lesson": 43,
+      "theory": 15,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 46,
+      "analysisX": 46,
+      "codeY": -169.984375,
+      "analysisY": 506.96875,
+      "overflow": false
+    },
+    {
+      "lang": "ru",
+      "width": 320,
+      "lesson": 43,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lang": "ru",
+      "width": 320,
+      "lesson": 44,
+      "theory": 17,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 46,
+      "analysisX": 46,
+      "codeY": -222.265625,
+      "analysisY": 568.875,
+      "overflow": false
+    },
+    {
+      "lang": "ru",
+      "width": 320,
+      "lesson": 44,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lang": "ru",
+      "width": 320,
+      "lesson": 45,
+      "theory": 16,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 46,
+      "analysisX": 46,
+      "codeY": -300,
+      "analysisY": 719.71875,
+      "overflow": false
+    },
+    {
+      "lang": "ru",
+      "width": 320,
+      "lesson": 45,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lang": "uz",
+      "width": 1440,
+      "lesson": 43,
+      "theory": 15,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 97,
+      "analysisX": 783.546875,
+      "codeY": 273.078125,
+      "analysisY": 273.078125,
+      "overflow": false
+    },
+    {
+      "lang": "uz",
+      "width": 1440,
+      "lesson": 43,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lang": "uz",
+      "width": 1440,
+      "lesson": 44,
+      "theory": 17,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 97,
+      "analysisX": 783.546875,
+      "codeY": 231.21875,
+      "analysisY": 231.21875,
+      "overflow": false
+    },
+    {
+      "lang": "uz",
+      "width": 1440,
+      "lesson": 44,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lang": "uz",
+      "width": 1440,
+      "lesson": 45,
+      "theory": 16,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 97,
+      "analysisX": 783.546875,
+      "codeY": 153.515625,
+      "analysisY": 153.515625,
+      "overflow": false
+    },
+    {
+      "lang": "uz",
+      "width": 1440,
+      "lesson": 45,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lang": "uz",
+      "width": 320,
+      "lesson": 43,
+      "theory": 15,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 46,
+      "analysisX": 46,
+      "codeY": -142.484375,
+      "analysisY": 534.46875,
+      "overflow": false
+    },
+    {
+      "lang": "uz",
+      "width": 320,
+      "lesson": 43,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lang": "uz",
+      "width": 320,
+      "lesson": 44,
+      "theory": 17,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 46,
+      "analysisX": 46,
+      "codeY": -139.5,
+      "analysisY": 651.640625,
+      "overflow": false
+    },
+    {
+      "lang": "uz",
+      "width": 320,
+      "lesson": 44,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lang": "uz",
+      "width": 320,
+      "lesson": 45,
+      "theory": 16,
+      "checks": 5,
+      "teacherReveal": true,
+      "codeX": 46,
+      "analysisX": 46,
+      "codeY": -230,
+      "analysisY": 789.71875,
+      "overflow": false
+    },
+    {
+      "lang": "uz",
+      "width": 320,
+      "lesson": 45,
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "checks": 3
+    },
+    {
+      "lesson": "43",
+      "task": "book",
+      "pythonExecution": true,
+      "output": "«Шинель», Гоголь (1842)\n«Нос», Гоголь (1836)\n"
+    },
+    {
+      "lesson": "43",
+      "task": "classroom",
+      "pythonExecution": true,
+      "output": "0\n['Мадина', 'Тимур', 'Али']\n85.0\nМадина: 92\n[]\n"
+    },
+    {
+      "lesson": "43",
+      "task": "catalog",
+      "pythonExecution": true,
+      "output": "0\n13000\n15000\nValueError\n12000\n"
+    },
+    {
+      "lesson": "44",
+      "task": "dog",
+      "pythonExecution": true,
+      "output": "Животное, 2\nРекс, 3, овчарка\nРекс 3 овчарка\nTrue\n"
+    },
+    {
+      "lesson": "44",
+      "task": "shapes",
+      "pythonExecution": true,
+      "output": "37\n25\nTrue\n"
+    },
+    {
+      "lesson": "44",
+      "task": "delivery",
+      "pythonExecution": true,
+      "output": "Книга — 10000 сум 5000\nКурс — 30000 сум 0\n0.5\n"
+    },
+    {
+      "lesson": "45",
+      "task": "products",
+      "pythonExecution": true,
+      "output": "Книга — 10000 сум\n5000\n0\nValueError\n10000\n"
+    },
+    {
+      "lesson": "45",
+      "task": "cart",
+      "pythonExecution": true,
+      "output": "0\n55000\n55000\n2\nValueError\n2\n"
+    },
+    {
+      "lesson": "45",
+      "task": "shop",
+      "pythonExecution": true,
+      "output": "Книга — 10000 сум x 2, доставка: 5000 сум\nКурс Python — 30000 сум x 1, доставка: 0 сум\nИтого: 55000 сум\nКорзина пуста\n59000\n0\n"
+    }
+  ],
+  "errors": []
+}

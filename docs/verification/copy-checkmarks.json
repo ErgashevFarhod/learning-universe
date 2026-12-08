@@ -1,0 +1,33 @@
+{
+  "views": [
+    {
+      "path": "oop/lessons/oop-class-instance",
+      "language": "RU",
+      "check": true,
+      "reset": true,
+      "copiedCharacters": 141
+    },
+    {
+      "path": "oop/lessons/oop-class-instance",
+      "language": "UZ",
+      "check": true,
+      "reset": true,
+      "copiedCharacters": 141
+    },
+    {
+      "path": "html/reference/html-reference",
+      "language": "RU",
+      "check": true,
+      "reset": true,
+      "copiedCharacters": 214
+    },
+    {
+      "path": "css/reference/css-reference",
+      "language": "UZ",
+      "check": true,
+      "reset": true,
+      "copiedCharacters": 126
+    }
+  ],
+  "errors": []
+}

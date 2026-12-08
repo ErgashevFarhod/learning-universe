@@ -1,0 +1,31 @@
+[
+  {
+    "lesson": 2,
+    "task": "task-06",
+    "output": "9\n"
+  },
+  {
+    "lesson": 20,
+    "task": "task-06",
+    "output": "12\n"
+  },
+  {
+    "lesson": 23,
+    "task": "task-06",
+    "output": "Ali 12\n"
+  },
+  {
+    "role": "owner",
+    "collections": 23,
+    "languages": 2,
+    "tasksPerCollection": 7,
+    "pageErrors": []
+  },
+  {
+    "role": "student",
+    "collections": 23,
+    "languages": 2,
+    "tasksPerCollection": 7,
+    "pageErrors": []
+  }
+]

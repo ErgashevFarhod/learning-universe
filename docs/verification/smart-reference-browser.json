@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "subject": "python",
+      "count": 229,
+      "query": "sep=",
+      "compact": true,
+      "desktopSideBySide": true,
+      "mobile320": true
+    },
+    {
+      "subject": "html",
+      "count": 39,
+      "query": "jadval",
+      "compact": true,
+      "desktopSideBySide": true,
+      "mobile320": true
+    },
+    {
+      "subject": "css",
+      "count": 41,
+      "query": "внутренний",
+      "compact": true,
+      "desktopSideBySide": true,
+      "mobile320": true
+    },
+    {
+      "subject": "oop",
+      "count": 24,
+      "query": "vorislik",
+      "compact": true,
+      "desktopSideBySide": true,
+      "mobile320": true
+    }
+  ],
+  "pageErrors": [],
+  "languages": [
+    "ru",
+    "uz"
+  ]
+}

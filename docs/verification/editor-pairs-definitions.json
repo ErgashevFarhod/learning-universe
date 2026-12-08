@@ -1,0 +1,14 @@
+{
+  "pairs": [
+    "()",
+    "[]",
+    "{}",
+    "\"\"",
+    "''"
+  ],
+  "errors": [],
+  "pairBackspace": true,
+  "russianDefinitions": 4,
+  "uzbekDefinitions": 4,
+  "mobileOverflow": false
+}

@@ -1,0 +1,74 @@
+{
+  "report": [
+    {
+      "slug": "python-03-conditions",
+      "added": 3
+    },
+    {
+      "slug": "python-04-logic-rules",
+      "added": 1
+    },
+    {
+      "slug": "python-06-accumulators",
+      "added": 1
+    },
+    {
+      "slug": "python-07-while-control",
+      "added": 1
+    },
+    {
+      "slug": "python-09-string-sequences",
+      "added": 1
+    },
+    {
+      "slug": "python-10-string-methods",
+      "added": 1
+    },
+    {
+      "slug": "python-12-list-tools-tuples",
+      "added": 1
+    },
+    {
+      "slug": "python-15-scope-defaults",
+      "added": 1
+    },
+    {
+      "slug": "python-17-dictionaries",
+      "added": 1
+    },
+    {
+      "slug": "python-18-sets-collections",
+      "added": 1
+    },
+    {
+      "slug": "python-19-args-kwargs",
+      "added": 1
+    },
+    {
+      "slug": "python-21-try-except",
+      "added": 1
+    },
+    {
+      "slug": "python-22-else-finally-raise",
+      "added": 1
+    },
+    {
+      "slug": "python-23-files-json",
+      "added": 1
+    }
+  ],
+  "keys": [
+    "python:Tab",
+    "python:Enter",
+    "html:Tab",
+    "html:Enter",
+    "css:Tab",
+    "css:Enter"
+  ],
+  "mobile320": true,
+  "languages": [
+    "ru",
+    "uz"
+  ],
+  "pageErrors": []
+}

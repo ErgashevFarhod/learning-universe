@@ -1,0 +1,62 @@
+from .common import lesson,screen,lab,check
+FORM='''<form action="/enroll/" method="post">
+  <p>
+    <label for="student">Name</label>
+    <input id="student" name="student" required>
+  </p>
+  <p>
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email" required>
+  </p>
+  <p>
+    <label for="course">Course</label>
+    <select id="course" name="course">
+      <option value="html">HTML</option>
+      <option value="python">Python</option>
+    </select>
+  </p>
+  <button type="submit">Apply</button>
+  <button type="reset">Reset</button>
+</form>'''
+LESSON=lesson(6,'html-forms','Формы и поля ввода','Formalar va kiritish maydonlari',
+ 'Спроектируйте заявку на курс: понятные подписи, подходящие поля и данные, которые сможет получить сервер.',
+ 'Kursga ariza tuzing: tushunarli yozuvlar, mos maydonlar va server oladigan maʼlumotlar.',
+ 'HTML-элементы, атрибуты, вложенность и id.','HTML elementlari, atributlar, ichma-ich tuzilish va id.',
+ 'Связать label с полем; различать id/name/value; собрать form с input/select/textarea и объяснить ограничения браузерной проверки.',
+ 'labelni maydonga bog‘lash; id/name/valueni ajratish; input/select/textareali forma tuzish va brauzer tekshiruvi chegaralarini tushuntirish.',[
+ screen('journey','concept','Форма начинает разговор с сервером\nПосетитель заполняет поля, браузер собирает значения, сервер проверяет их и принимает решение. HTML создаёт интерфейс и имена данных. Сам по себе он не сохраняет заявку в базе.\nСегодня создадим форму заявки на курс. В учебном preview отправка заблокирована: можно менять поля и сбрасывать значения, но данные никуда не уходят.',
+ 'Forma server bilan suhbatni boshlaydi\nMehmon maydonlarni to‘ldiradi, brauzer qiymatlarni yig‘adi, server tekshirib qaror qiladi. HTML interfeys va maʼlumot nomlarini yaratadi. O‘zi arizani bazaga saqlamaydi.\nBugun kursga ariza formasini tuzamiz. O‘quv previewda yuborish bloklangan: maydonlarni o‘zgartirib tiklash mumkin, maʼlumot hech qayerga ketmaydi.'),
+ screen('form','code','form объединяет поля\naction задаёт адрес обработчика, method — способ запроса. GET обычно подходит поиску, POST — созданию заявки. Обработчик должен существовать на сервере.\nНажмите подпись Name и проверьте фокус. Измените поля, затем Reset: начальные значения восстановятся. Apply в preview не отправляет запрос.',
+ 'form maydonlarni birlashtiradi\naction qayta ishlovchi manzil, method so‘rov usulidir. GET odatda qidiruvga, POST ariza yaratishga mos. Serverda qayta ishlovchi mavjud bo‘lishi kerak.\nName yozuvini bosib fokusni tekshiring. Maydonlarni o‘zgartirib Reset bosing: boshlang‘ich holat qaytadi. Previewdagi Apply so‘rov yubormaydi.',FORM,topics=('form-container',)),
+ screen('label','comparison','У поля должно быть доступное название\nВ A есть только placeholder: подсказка исчезает после ввода. В B label остаётся видимым и связан с input через for/id. Можно нажать на подпись, чтобы перейти в поле.\nНе заменяйте label соседним p. Текст рядом не устанавливает программную связь.',
+ 'Maydonning tushunarli nomi bo‘lsin\nAda faqat placeholder bor: yozilgach maslahat yo‘qoladi. Bda label ko‘rinib qoladi va for/id bilan inputga bog‘langan. Yozuvni bosib maydonga o‘tish mumkin.\nlabelni yonidagi p bilan almashtirmang. Yaqin matn dasturiy bog‘lanish o‘rnatmaydi.',
+ '<input placeholder="Student name">',other_html='<label for="name">Student name</label>\n<input id="name" name="student" placeholder="Ali">',topics=('form-label',)),
+ screen('names','code','id, name и value различаются\nid связывает поле с label и должен быть уникален. name — ключ данных для сервера. value — значение. В примере браузер подготовит student=Ali.\nПоле с одним id, но без name обычно не включается в отправку. Несколько radio одной группы, наоборот, используют общий name.',
+ 'id, name va value farqli\nid maydonni labelga bog‘laydi va yagona bo‘ladi. name server uchun maʼlumot kaliti. value qiymatdir. Namunada brauzer student=Ali tayyorlaydi.\nFaqat idsi bor, namesiz maydon odatda yuborilmaydi. Bir guruhdagi radio esa bir xil namedan foydalanadi.',
+ '<label for="student-id">Name</label>\n<input id="student-id" name="student" value="Ali">',topics=('form-input',)),
+ lab('types','Тип меняет поведение поля\nПереключайте text, email, password и number. Попробуйте ввести одинаковую строку. password маскирует символы; email описывает ожидаемый формат; number даёт числовой интерфейс.\nНе вводите реальные пароли. Тип password не шифрует данные: для реального сайта нужен HTTPS.',
+ 'Tur maydon xatti-harakatini o‘zgartiradi\ntext, email, password va numberni almashtiring. Bir xil satr kiritib ko‘ring. password belgilarni yashiradi; email kutilgan formatni bildiradi; number son interfeysini beradi.\nHaqiqiy parol yozmang. password maʼlumotni shifrlamaydi: haqiqiy saytga HTTPS kerak.',
+ '<label for="sample">Sample field</label>\n<input id="sample" name="sample" type="text">',kind='html-attribute',property='type',values=('text','email','password','number'),selector='input'),
+ screen('validation','code','Браузер помогает, сервер проверяет окончательно\nrequired требует заполнить поле; email проверяет базовый формат; min/max ограничивают число. Эти ограничения можно обойти, поэтому сервер проверяет всё повторно.\nВ своём локальном файле попробуйте отправить пустую форму и некорректный email. В нашем изолированном preview отправка отключена целиком.',
+ 'Brauzer yordam beradi, server yakuniy tekshiradi\nrequired maydonni to‘ldirishni talab qiladi; email sodda formatni tekshiradi; min/max sonni cheklaydi. Ularni chetlab o‘tish mumkin, shu sabab server hammasini yana tekshiradi.\nMahalliy faylingizda bo‘sh forma va noto‘g‘ri email bilan yuborishni sinang. Izolyatsiyalangan previewda yuborish to‘liq o‘chirilgan.',
+ '<form>\n  <p>\n    <label for="email">Email</label>\n    <input type="email" id="email" name="email" required>\n  </p>\n  <p>\n    <label for="hours">Hours</label>\n    <input type="number" id="hours" name="hours" min="1" max="8">\n  </p>\n  <button type="submit">Check</button>\n</form>',topics=('form-validation',)),
+ screen('choices','code','Флажок и группа radio\ncheckbox — независимое да/нет. Radio с одним name образуют единственный выбор. value указывает, что получит сервер. Невыбранный checkbox обычно не отправляется.\nНажмите RU и UZ по очереди: одновременно выбран только один язык. Флажок notes не зависит от них.',
+ 'Belgi va radio guruhi\ncheckbox mustaqil ha/yo‘q tanlovidir. Bir nameli radio bitta tanlovni tashkil qiladi. value server oladigan qiymatni beradi. Belgilanmagan checkbox odatda yuborilmaydi.\nRU va UZni navbat bilan bosing: faqat bitta til tanlanadi. notes belgisi ularga bog‘liq emas.',
+ '<p><label><input type="checkbox" name="notes" value="yes"> Send notes</label></p>\n<label><input type="radio" name="language" value="ru" checked> RU</label>\n<label><input type="radio" name="language" value="uz"> UZ</label>',topics=('form-choice',)),
+ screen('select','code','select показывает подпись, отправляет value\nКаждый option — один вариант. selected задаёт начальный выбор. В примере пользователь видит Python, а сервер получит course=python.\nЗначения лучше делать стабильными короткими кодами. Перевод подписи не должен менять ключи backend.',
+ 'select nomni ko‘rsatadi, valueni yuboradi\nHar option bitta variant. selected boshlang‘ich tanlovni beradi. Namunada odam Pythonni ko‘radi, server course=python oladi.\nQiymatlarni barqaror qisqa kodlar qiling. Yozuv tarjimasi backend kalitlarini o‘zgartirmasin.',
+ '<label for="course">Course</label>\n<select id="course" name="course">\n  <option value="html">HTML</option>\n  <option value="python" selected>Python</option>\n</select>',topics=('form-select','form-option')),
+ screen('textarea','code','Многострочный текст и недоступные поля\ntextarea хранит начальный текст между тегами. readonly запрещает правку, но значение отправляется. disabled отключает поле и исключает его из обычной отправки.\nНе используйте disabled для защиты роли или цены: злоумышленник может изменить HTML. Права и расчёты контролирует сервер.',
+ 'Ko‘p qatorli matn va o‘chirilgan maydonlar\ntextarea boshlang‘ich matnni teglar orasida saqlaydi. readonly tahrirni taqiqlaydi, ammo qiymat yuboriladi. disabled maydonni o‘chiradi va odatiy yuborishdan chiqaradi.\nRol yoki narx himoyasi uchun disabledga ishonmang: HTMLni o‘zgartirish mumkin. Ruxsat va hisobni server boshqaradi.',
+ '<p><label>Comment<br><textarea name="comment" rows="3">I want to learn Python.</textarea></label></p>\n<p><label>Course <input name="course" value="HTML" readonly></label></p>\n<p><label>Group <input name="group" value="Pending" disabled></label></p>',topics=('form-textarea',)),
+ screen('buttons','code','Кнопке нужен явный type\nsubmit начинает отправку, reset возвращает исходные значения, button ждёт отдельной логики. Укажите type явно, чтобы вспомогательная кнопка случайно не отправила форму.\nИзмените Ali и нажмите Reset: вернётся Ali. Это восстановление начального состояния, а не обязательная очистка.',
+ 'Tugmaga aniq type kerak\nsubmit yuborishni boshlaydi, reset boshlang‘ich qiymatni qaytaradi, button alohida mantiqni kutadi. Yordamchi tugma tasodifan formani yubormasligi uchun typeni aniq yozing.\nAlini o‘zgartirib Reset bosing: Ali qaytadi. Bu har doim tozalash emas, boshlang‘ich holatni tiklashdir.',
+ '<form>\n  <input name="student" value="Ali">\n  <button type="submit">Apply</button>\n  <button type="reset">Reset</button>\n  <button type="button">Help</button>\n</form>',topics=('form-buttons',)),
+ screen('upload','explanation','Файл и скрытое поле\ninput type="file" выбирает файл. Для реальной загрузки форма использует POST и enctype="multipart/form-data"; сервер проверяет размер и содержимое файла. accept лишь подсказывает тип в окне выбора.\nhidden передаёт служебное значение без видимого поля, но пользователь может его изменить. Это не место для секретов и не средство проверки доступа.',
+ 'Fayl va yashirin maydon\ninput type="file" fayl tanlaydi. Haqiqiy yuklashda forma POST va enctype="multipart/form-data" ishlatadi; server fayl hajmi va mazmunini tekshiradi. accept tanlash oynasiga faqat maslahat beradi.\nhidden ko‘rinadigan maydonsiz xizmat qiymatini uzatadi, ammo foydalanuvchi uni o‘zgartirishi mumkin. U sir yoki ruxsat tekshiruvi uchun emas.'),
+ check('successful-fields','Какие значения отправятся?\nФорма содержит три текстовых input: name="a" с value="1"; name="b" с readonly; name="c" с disabled. Сколько из этих полей попадут в обычную отправку?',
+ 'Qaysi qiymatlar yuboriladi?\nFormada uchta matn input bor: name="a" va value="1"; name="b" va readonly; name="c" va disabled. Odatiy yuborishga nechta maydon kiradi?',2,'Обычное и readonly отправляются, disabled — нет.','Oddiy va readonly yuboriladi, disabled yo‘q.'),
+ screen('workshop','explanation','Практика: заявка на курс\nЗа 35 минут соберите форму: имя, email, курс, язык radio, согласие checkbox и комментарий textarea. Все поля имеют name, видимые подписи, уникальные id при использовании for. Имя и email обязательны. Добавьте Submit и Reset.\nПроверьте Tab-порядок, нажатие на label, пустые обязательные поля и сброс. Запишите ожидаемые пары name=value для одного заполнения. Партнёр должен заполнить форму без устных подсказок. Данные пока не сохраняются на сервере.',
+ 'Mashq: kursga ariza\n35 daqiqada ism, email, kurs, til uchun radio, rozilik checkboxi va textarea izohli forma tuzing. Har maydonda name, ko‘rinadigan yozuv, for ishlatilganda yagona id bo‘lsin. Ism va email majburiy. Submit va Reset qo‘shing.\nTab tartibi, label bosilishi, bo‘sh majburiy maydonlar va tiklashni tekshiring. Bir to‘ldirish uchun kutilgan name=value juftlarini yozing. Sherik formani og‘zaki maslahatsiz to‘ldirsin. Maʼlumot hozircha serverda saqlanmaydi.'),
+ screen('summary','summary','Готовы связывать интерфейс и данные\nform задаёт обработчик и метод; label даёт название; input/select/textarea собирают значения; name определяет ключ. type улучшает интерфейс, а сервер отвечает за окончательную проверку.\nОбъясните разницу id/name/value и readonly/disabled. Сохраните форму: в CSS-части курса сделаем её читаемой и адаптивной.',
+ 'Interfeys va maʼlumotni bog‘lashga tayyormiz\nform qayta ishlovchi va usulni, label nomni beradi; input/select/textarea qiymatlarni yig‘adi; name kalitni belgilaydi. type interfeysni yaxshilaydi, yakuniy tekshiruv serverga tegishli.\nid/name/value va readonly/disabled farqini tushuntiring. Formani saqlang: CSS qismida uni o‘qiladigan va moslashuvchan qilamiz.')])

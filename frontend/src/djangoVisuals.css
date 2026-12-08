@@ -1,0 +1,61 @@
+.djv{margin:24px 0;display:grid;gap:16px;padding:18px;border:1px solid #ffffff25;border-radius:16px;background:#ffffff06}
+.djv .lab-controls{align-items:center}
+.djv-label,.djv-count{font-size:12px;opacity:.75}
+.djv-count{margin-left:auto;font-family:'JetBrains Mono',monospace}
+.djv-chain{display:flex;gap:26px;flex-wrap:wrap}
+.djv-node{position:relative;flex:1 1 120px;display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 10px;border:1px solid #ffffff25;border-radius:14px;opacity:.4;transition:opacity .3s,border-color .3s,background .3s;text-align:center;font-size:13px}
+.djv-node.is-on{opacity:1}
+.djv-node.is-current{border-color:var(--ring);background:color-mix(in srgb,var(--ring) 14%,transparent)}
+.djv-arrow{position:absolute;right:-23px;top:50%;transform:translateY(-50%);opacity:.6}
+.djv-caption{margin:0;font-size:15px;line-height:1.7;min-height:3.4em}
+.djv-two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.djv-two h3{font-size:13px;color:var(--highlight);margin:0 0 8px}
+.djv-browser{border:1px solid #ffffff35;border-radius:10px;overflow:hidden;background:#fff;color:#222}
+.djv-bar{background:#e8e8ea;color:#555;font:11px 'JetBrains Mono',monospace;padding:7px 10px}
+.djv-page{padding:12px 14px;font:14px Arial,sans-serif;line-height:1.5}
+.djv-page p{margin:4px 0}
+.djv-note{font-size:12px;opacity:.75;margin:8px 0 0;line-height:1.6}
+.djv-global{font-size:13px;padding:10px 14px;border:1px dashed #ffffff50;border-radius:10px}
+.djv-project{display:grid;gap:6px;padding:14px;border:1px solid #7ee2b8;border-radius:12px;font-size:13px}
+.djv-project em{font-style:normal;color:#7ee2b8;font-weight:700}
+.djv-project.is-broken{border-color:#ff8a80}
+.djv-project.is-broken em{color:#ff8a80}
+.djv-box{font:12px 'JetBrains Mono',monospace;padding:8px;border-radius:8px;background:color-mix(in srgb,var(--ring) 20%,transparent)}
+.djv-tree{display:grid;gap:4px}
+.djv-tree button{display:flex;align-items:center;gap:8px;text-align:left;background:transparent;color:inherit;border:1px solid transparent;border-radius:8px;padding:8px 12px;font:13px 'JetBrains Mono',monospace}
+.djv-tree button[aria-pressed=true]{border-color:var(--ring);background:color-mix(in srgb,var(--ring) 14%,transparent)}
+.djv-rocket-page{padding:26px 18px;text-align:center;font:15px Arial,sans-serif}
+.djv-rocket-page p{font-size:12px;color:#666}
+.djv-rocket{font-size:44px}
+.dj-code-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0;min-width:0}
+.dj-code-pair>*{min-width:0}
+.dj-code-single{margin:24px 0;max-width:760px}
+.dj-practice-task{border:1px solid #ffffff25;border-radius:16px;padding:20px;margin:16px 0;background:#ffffff05}
+.dj-practice-task ol{line-height:1.8;font-size:15px}
+.dj-practice-check{font-size:14px;border-left:3px solid var(--ring);padding:8px 12px;background:#ffffff08;border-radius:6px}
+.dj-practice-task details{margin-top:12px}
+.dj-practice-task summary{cursor:pointer;color:var(--highlight);font-size:13px}
+@media(max-width:800px){.djv-two,.dj-code-pair{grid-template-columns:1fr}.djv-chain{gap:10px}.djv-arrow{display:none}.djv-node{flex-basis:40%}}
+.djv-terminal{font:13px 'JetBrains Mono',monospace;background:#0b0d10;border-radius:10px;padding:12px 14px}
+.djv-prompt{color:#7ee2b8}
+.djv-table{width:100%;border-collapse:collapse;font-size:14px}
+.djv-table th,.djv-table td{text-align:left;padding:9px 10px;border-bottom:1px solid #ffffff20}
+.djv-table th{font-size:12px;color:var(--highlight);font-weight:600}
+.djv-table code{font:13px 'JetBrains Mono',monospace;color:#ffd38a}
+.djv-error{color:#ff8a80;margin-top:6px}
+.djv-ok{color:#7ee2b8}
+.djv-bad{color:#ff8a80}
+.djv-tree button.djv-extra{color:#ff8a80}
+.djv-project-box{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 14px;border:1px solid var(--ring);border-radius:12px;font-size:13px}
+.djv-project-box span{opacity:.8}
+.djv-apps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.djv-apps button{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;border:1px dashed #ffffff50;border-radius:10px;background:transparent;color:inherit;font:13px 'JetBrains Mono',monospace}
+.djv-apps button[aria-pressed=true]{border-style:solid;border-color:var(--ring);background:color-mix(in srgb,var(--ring) 14%,transparent)}
+.djv-tree .djv-new{color:#7ee2b8}
+.djv-row{display:flex;align-items:center;gap:8px;padding:6px 12px;font:13px 'JetBrains Mono',monospace}
+.djv-line{padding:2px 6px;border-radius:6px;opacity:.7;white-space:pre}
+.djv-line.is-match{opacity:1;background:color-mix(in srgb,#7ee2b8 22%,transparent);color:#7ee2b8}
+.djv-h1{font-size:22px;margin:0 0 6px}
+.djv-404{color:#c62828}
+@media(max-width:800px){.djv-apps{grid-template-columns:1fr 1fr}}
+.dj-practice-part{margin:32px 0 4px;font-size:20px;color:var(--highlight)}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-11-02",
+  "checks": [
+    "12 theory sections",
+    "six optional pairs",
+    "no mounted editors before opening",
+    "index5 maps to last character",
+    "same last character has index-1",
+    "actual Python first/last/reverse from stdin",
+    "actual browser IndexError is visible",
+    "five final checks",
+    "UZ320 no page overflow",
+    "UZ interactive diagram",
+    "RU320 no overflow",
+    "teacher starts with first section",
+    "teacher reveals next without practice gate",
+    "no page errors"
+  ],
+  "errors": []
+}

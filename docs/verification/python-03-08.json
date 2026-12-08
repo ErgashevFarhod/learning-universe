@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-02",
+  "results": [
+    {
+      "number": 3,
+      "slug": "python-03-conditions",
+      "checks": [
+        "all theory sections render",
+        "all six optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "inclusive boundary18",
+        "boundary17 false",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 4,
+      "slug": "python-04-logic-rules",
+      "checks": [
+        "all theory sections render",
+        "all six optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "and needs two flags",
+        "or accepts one flag",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 5,
+      "slug": "python-05-for-range",
+      "checks": [
+        "all theory sections render",
+        "all six optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "range trace never prints stop",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 6,
+      "slug": "python-06-accumulators",
+      "checks": [
+        "all theory sections render",
+        "all six optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 7,
+      "slug": "python-07-while-control",
+      "checks": [
+        "all theory sections render",
+        "all six optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 8,
+      "slug": "python-08-nested-loops",
+      "checks": [
+        "all theory sections render",
+        "all six optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    }
+  ],
+  "errors": []
+}

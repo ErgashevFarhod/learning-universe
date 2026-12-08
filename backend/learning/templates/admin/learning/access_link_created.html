@@ -1,0 +1,9 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<p>Скопируйте ссылку и отправьте ученику лично. Она показывается только сейчас. При потере отзовите её и создайте новую.</p>
+<p>Havolani nusxalab, oʻquvchiga shaxsan yuboring. U faqat hozir koʻrsatiladi. Yoʻqolsa, bekor qilib yangisini yarating.</p>
+<label for="issued-link">Одноразовая ссылка / Bir martalik havola</label>
+<textarea id="issued-link" readonly rows="3" style="width:100%;max-width:900px">{{ link_url }}</textarea>
+<p>Действует до / Amal qilish muddati: {{ expires }}</p>
+<p><a href="{% url 'admin:learning_accesslink_changelist' %}">К списку ссылок / Havolalar roʻyxati</a></p>
+{% endblock %}

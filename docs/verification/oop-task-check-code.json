@@ -1,0 +1,33 @@
+{
+  "views": [
+    {
+      "width": 1280,
+      "lang": "RU",
+      "checks": 2,
+      "blankEditors": true,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "UZ",
+      "checks": 2,
+      "blankEditors": true,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "RU",
+      "checks": 2,
+      "blankEditors": true,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "UZ",
+      "checks": 2,
+      "blankEditors": true,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

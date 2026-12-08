@@ -1,0 +1,140 @@
+.lesson-shell{max-width:1040px;margin:38px auto 45px;min-height:620px}.lesson-topline{display:flex;justify-content:space-between;align-items:center;gap:16px}.presentation-toggle,.step-controls button,.presentation-controls button,.hint-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #ffffff40;background:#ffffff0c;border-radius:10px;color:inherit;padding:11px 15px;font-size:12px}.presentation-toggle[aria-pressed=true]{background:var(--ring);color:#172337}.lesson-heading{margin:35px 0}.example-badge{font-size:10px;letter-spacing:.05em;display:inline-block;color:var(--highlight);border:1px solid #ffffff30;padding:7px 12px;border-radius:30px}.lesson-heading h1{font-size:clamp(30px,4vw,49px);line-height:1.2;letter-spacing:-.05em;max-width:830px;margin:20px 0}.lesson-heading>p{max-width:700px;font-size:16px;line-height:1.8;opacity:.85}.lesson-context{display:grid;grid-template-columns:1fr 1fr;gap:30px;border-block:1px solid #ffffff25;padding:20px 0;margin-bottom:32px}.lesson-context h2{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--highlight)}.lesson-context p{font-size:13px;line-height:1.9;margin-bottom:0}.lesson-tabs{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #ffffff40;gap:6px}.lesson-tabs button{display:flex;gap:12px;align-items:center;justify-content:center;border:0;background:none;color:inherit;padding:20px 12px;font-size:14px;border-bottom:3px solid transparent}.lesson-tabs button span{opacity:.45;font:10px 'JetBrains Mono',monospace}.lesson-tabs [aria-selected=true]{border-color:var(--ring);background:#ffffff0d;color:var(--highlight)}.lesson-panel{padding-top:20px;outline-offset:5px}.learning-block{max-width:850px;margin:0 auto 24px;padding:24px 28px;background:#0a1b2c4d;border:1px solid #ffffff16;border-radius:18px}.lesson-paragraph{white-space:pre-line;font-size:15px;line-height:1.9;margin:0 0 18px}.lesson-paragraph:first-child{font-weight:700;font-size:20px;line-height:1.5;color:var(--highlight)}.lesson-paragraph:last-child{margin-bottom:0}.code-example{margin:22px 0 8px;background:#081b30;border:1px solid #ffffff26;border-radius:12px;overflow:hidden;color:#e7f0ff}.code-toolbar{display:flex;justify-content:space-between;align-items:center;padding:10px 16px;border-bottom:1px solid #ffffff16;font:11px 'JetBrains Mono',monospace;color:#a8c9e6}.code-toolbar button{display:flex;align-items:center;gap:8px;border:0;background:none;color:inherit;padding:5px}.code-example pre{margin:0;padding:18px 12px;overflow:auto;font:12px/1.9 'JetBrains Mono',monospace}.code-line{display:flex;gap:15px;min-height:23px}.line-number{width:25px;flex-shrink:0;user-select:none;text-align:right;color:#7f96ad}.token-string{color:#b4e3af}.token-function{color:#8bceff}.token-number{color:#ffc78e}.list-explorer{margin-top:24px}.explorer-controls{display:flex;align-items:center;gap:24px;flex-wrap:wrap;font-size:12px}.explorer-controls label{font-size:11px}.explorer-controls input{width:85px;font:17px 'JetBrains Mono',monospace}.expression{font:18px 'JetBrains Mono',monospace;color:var(--highlight)}.list-cells{display:grid;grid-template-columns:repeat(auto-fit,minmax(65px,1fr));gap:10px;margin:28px 0}.list-cell{display:flex;flex-direction:column;align-items:center;border:1px solid #ffffff35;border-radius:12px;overflow:hidden;transition:background .2s,transform .2s}.list-cell span{font:12px 'JetBrains Mono',monospace;padding:10px;color:#b4cce3}.list-cell strong{padding:17px 5px;border-block:1px solid #ffffff20;width:100%;text-align:center;font-size:17px;overflow-wrap:anywhere}.list-cell.selected{background:#76ceff26;border-color:var(--ring);transform:translateY(-5px)}.step-description{min-height:132px;padding:18px 20px;background:#ffffff08;border-left:2px solid var(--ring);margin-bottom:20px}.step-description small{color:var(--highlight);font:11px 'JetBrains Mono',monospace}.step-description p{font-size:14px;line-height:1.6}.step-description output{font-size:14px}.step-controls{display:flex;gap:10px;justify-content:space-between}.step-controls button:disabled,.presentation-controls button:disabled{opacity:.4}.practice-form{display:flex;align-items:flex-end;gap:14px;margin-top:20px}.practice-form label{margin:0;max-width:160px;flex:1}.practice-form input{font-family:'JetBrains Mono',monospace}.lesson-primary{display:inline-flex;align-items:center;justify-content:center;gap:12px;border:0;border-radius:10px;background:var(--ring);color:#172337;padding:13px 18px;font-size:13px;font-weight:700}.lesson-primary:disabled{opacity:.5}.answer-correct{color:#b7f5cc}.answer-incorrect{color:#ffe2ba}.answer-correct,.answer-incorrect{font-size:14px;line-height:1.7}.hint-toggle{margin-top:14px;font-size:11px}.hint-body{border-left:2px solid var(--ring);padding:12px 18px;font-size:13px;line-height:1.8}.session-note{font-size:11px;text-align:center;opacity:.7}.presentation-mode .lesson-heading{margin-top:20px}.presentation-mode .lesson-heading h1{font-size:40px}.presentation-mode .lesson-paragraph{font-size:23px;line-height:1.8}.presentation-mode .code-example pre{font-size:18px}.presentation-mode .learning-block{max-width:none;padding:35px}.presentation-controls{display:flex;justify-content:flex-end;align-items:center;gap:14px;margin:24px 0}.presentation-controls>span{margin-right:auto;font:14px 'JetBrains Mono',monospace}.lesson-list-entry{display:block;position:relative;text-decoration:none;color:inherit;padding:30px 65px 30px 26px;border:1px solid #ffffff35;border-radius:18px;background:#ffffff08;margin:15px 0}.lesson-list-entry:hover{border-color:var(--ring);background:#ffffff12}.lesson-list-entry>span{font-size:11px;color:var(--highlight)}.lesson-list-entry h2{font-size:23px;line-height:1.5}.lesson-list-entry>svg{position:absolute;right:24px;top:50%}.presentation-toggle:focus-visible,.lesson-tabs button:focus-visible{position:relative;z-index:1}@media(max-width:700px){.lesson-shell{margin:22px 0}.lesson-topline{align-items:flex-start}.lesson-topline button{font-size:10px}.presentation-toggle{max-width:145px;padding:9px}.lesson-context{grid-template-columns:1fr;gap:10px}.lesson-heading h1{font-size:30px}.lesson-tabs{gap:0}.lesson-tabs button{font-size:10px;gap:0;padding:17px 4px}.lesson-tabs button span{display:none}.learning-block{padding:19px 14px}.lesson-paragraph{font-size:13px}.lesson-paragraph:first-child{font-size:17px}.step-controls{gap:5px}.step-controls button{font-size:9px;padding:10px 7px;gap:4px}.step-controls button svg{width:12px}.list-cell strong{font-size:12px}.list-cells{gap:6px;grid-template-columns:repeat(auto-fit,minmax(55px,1fr))}.explorer-controls{gap:14px}.expression{font-size:15px}.presentation-mode .lesson-paragraph{font-size:18px}.presentation-mode .learning-block{padding:20px 14px}.presentation-mode .lesson-heading h1{font-size:30px}.presentation-controls button{font-size:10px;padding:10px}.presentation-mode .code-example pre{font-size:12px}.lesson-list-entry h2{font-size:19px}.practice-form{gap:8px}.lesson-primary{font-size:11px}}
+.code-example .code-line{align-items:flex-start}.code-example .code-line>span:last-child{white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}.code-example pre{tab-size:4}
+
+/* OOP traces share the current world's palette and existing four-tab lesson view. */
+.oop-explorer {padding:clamp(16px,3vw,32px);border:1px solid color-mix(in srgb,currentColor 25%,transparent);border-radius:20px;background:color-mix(in srgb,currentColor 4%,transparent);min-width:0}
+.oop-model-note {font-size:.85rem;opacity:.8}
+.oop-explorer h3 {margin:12px 0}
+.oop-objects {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px;margin:24px 0}
+.oop-object {border:1px solid currentColor;border-radius:14px;padding:16px;min-width:0}
+.oop-object h4 {margin:0 0 14px;overflow-wrap:anywhere}
+.oop-object dl {margin:0}
+.oop-object dl>div {display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;padding:8px 0;border-top:1px solid color-mix(in srgb,currentColor 20%,transparent)}
+.oop-object dt,.oop-object dd {margin:0;min-width:0;overflow-wrap:anywhere}
+.oop-output {padding:18px 20px;border-top:1px solid #ffffff25;color:#f0f3f7;background:#14232a}
+.oop-output strong {font-size:.85rem;font-weight:500}
+.oop-output pre {padding:12px 0 0!important;margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.oop-explorer .step-controls {flex-wrap:wrap}
+@media(max-width:480px){.oop-explorer .step-controls button{flex:1 1 100%;justify-content:center}}
+
+.lesson-oop {--highlight:#172337}
+.lesson-oop .learning-block {background:#ffffff17;border-color:#17233730}
+.lesson-oop .learning-block h3 {font-size:clamp(19px,2vw,25px);line-height:1.5;margin:0 0 18px;overflow-wrap:anywhere}
+.lesson-oop .oop-explorer h3 {margin:12px 0}
+.lesson-oop .answer-correct {color:#123f28}
+.lesson-oop .answer-incorrect {color:#682c19}
+.lesson-oop .example-badge,.lesson-oop .lesson-context {border-color:#17233740}
+.oop-tabs {grid-template-columns:repeat(2,1fr)}
+.oop-source-page {display:block;margin-bottom:12px;opacity:.7;font-size:11px;letter-spacing:.05em}
+.oop-diagram {padding:clamp(15px,3vw,32px);margin-top:24px;border:1px solid #17233725;border-radius:18px;background:linear-gradient(145deg,#ffffff38,#ffffff0a)}
+.oop-blueprint {max-width:440px;margin:auto;border:1px dashed #17233788;border-radius:14px;padding:20px;display:grid;gap:8px;text-align:center}
+.oop-blueprint small,.oop-instance small {font-size:9px;letter-spacing:.15em;opacity:.7}
+.oop-blueprint strong {font:24px 'JetBrains Mono',monospace}
+.oop-blueprint>div {display:grid;gap:8px;font-size:12px;overflow-wrap:anywhere}
+.oop-connector {display:grid;justify-items:center;gap:10px;padding:20px 0;font-size:12px;text-align:center}
+.oop-instance-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.oop-instance {display:flex;flex-direction:column;align-items:center;gap:12px;border:1px solid #17233730;border-radius:18px;padding:24px 12px;color:inherit;background:#ffffff1a;min-width:0;transition:background .2s,border-color .2s}
+.oop-instance.is-active {background:#f7fbff70;border-color:#172337}
+.oop-instance strong {font-size:18px}.oop-instance code {font-size:11px;overflow-wrap:anywhere;max-width:100%}
+.oop-battery {width:70px;height:8px;border:1px solid currentColor;padding:1px;border-radius:3px}
+.oop-battery>span {display:block;height:100%;background:#294b58;border-radius:1px}
+.oop-diagram-caption {text-align:center;margin:20px 0 0;font-size:13px}
+.oop-principles {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.oop-principles section {position:relative;border:1px solid #17233735;border-radius:16px;background:#ffffff20;padding:22px;min-width:0}
+.oop-principle-number {float:right;font:11px 'JetBrains Mono',monospace;opacity:.6}
+.oop-principles h4 {font-size:17px;margin:16px 0 12px;overflow-wrap:anywhere}
+.oop-principles p {font-size:13px;line-height:1.8;margin:0}
+.oop-table {margin:24px 0;border:1px solid #17233730;border-radius:14px;overflow:auto}
+.oop-table table {border-collapse:collapse;width:100%;font-size:12px;line-height:1.7}
+.oop-table caption {padding:16px;text-align:left;font-weight:700;background:#ffffff20}
+.oop-table td,.oop-table th {padding:14px;text-align:left;border-top:1px solid #17233730;vertical-align:top}
+.oop-table th {background:#ffffff25}.oop-table code {font-size:12px}
+.oop-task-link {display:inline-flex;gap:10px;align-items:center;margin-top:20px;color:inherit;font-weight:bold}
+.python-workspace {margin:25px 0}.python-note,.python-hint p {font-size:13px;line-height:1.8}
+.python-hint,.python-solution {padding:20px;border:1px solid #17233740;border-radius:14px;margin-top:24px}
+.python-hint summary,.python-solution summary {cursor:pointer;font-weight:bold;line-height:1.6}
+.python-actions {display:flex;flex-wrap:wrap;gap:16px;margin:20px 0}
+.python-console {border-radius:14px;overflow:hidden;background:#172337;color:#f7fbff}
+.python-console h3 {padding:15px 20px;margin:0!important;font-size:14px!important;border-bottom:1px solid #ffffff25}
+.python-console pre {margin:0;padding:20px;font:13px/1.8 'JetBrains Mono',monospace;white-space:pre-wrap;overflow-wrap:anywhere;max-height:460px;overflow:auto}
+@media(max-width:600px){.oop-instance-grid,.oop-principles{grid-template-columns:1fr}.oop-table table{font-size:10px}.oop-table th,.oop-table td{padding:8px}.oop-table code{font-size:10px}.python-actions button{width:100%}}
+@media(prefers-reduced-motion:reduce){.oop-instance{transition:none}}
+.oop-principle-select {padding:0;border:0;background:none;color:inherit;text-align:left;width:100%;cursor:pointer}
+.oop-principle-select[aria-pressed=true] h4 {text-decoration:underline;text-underline-offset:6px}
+.oop-principle-demo {display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px;padding:24px;margin-top:16px;border:1px solid #17233755;border-radius:16px;background:#f7fbff55}
+.oop-principle-demo>div {display:flex;align-items:center;gap:14px;min-width:0}
+.oop-principle-demo span {padding:12px;border:1px solid #17233730;border-radius:10px;font-size:13px;overflow-wrap:anywhere}
+@media(min-width:601px){.oop-principle-demo svg{transform:rotate(-90deg)}}
+@media(max-width:600px){.oop-principle-demo,.oop-principle-demo>div{flex-direction:column}}
+/* Quiet emphasis in OOP prose; executable code panels keep their own styling. */
+.lesson-oop .oop-inline-code {font-family:'JetBrains Mono',monospace;font-size:.92em;font-weight:700;color:inherit;background:#ffffff28;padding:1px 5px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone;overflow-wrap:anywhere}
+.lesson-oop .oop-keyword {font-weight:700}
+.lesson-oop .oop-key-point {border-left:3px solid #ffffff;padding:12px 16px;background:#ffffff0c;border-radius:0 8px 8px 0;margin-top:12px}
+@media(max-width:600px){.lesson-oop .oop-key-point{padding:10px 12px}}
+.python-task>h1 {font-size:clamp(30px,4vw,48px);line-height:1.25;margin:28px 0 16px;letter-spacing:-.035em}
+.python-task-summary {font-size:16px;line-height:1.8;max-width:760px}
+.python-theory-link {display:inline-block;color:inherit;text-underline-offset:5px;margin:8px 0 16px}
+.python-task-item {padding-top:34px;margin-top:34px;border-top:1px solid #17233745}
+.python-task-title {display:flex;gap:16px;align-items:baseline;margin-bottom:22px}
+.python-task-title>span {font:14px 'JetBrains Mono',monospace;opacity:.6}
+.python-task-title h2 {font-size:clamp(23px,3vw,32px);line-height:1.4;margin:0;overflow-wrap:anywhere}
+.python-task-instructions {border-left:3px solid #fff;padding:20px 24px;background:#ffffff15;border-radius:0 12px 12px 0}
+.python-task-instructions small {display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px;opacity:.75}
+.python-task-instructions p {font-size:clamp(17px,1.7vw,20px);line-height:1.85;margin:0 0 14px;overflow-wrap:anywhere}
+.python-task-instructions p:last-child {margin-bottom:0}
+.python-task-source {margin-top:24px}
+@media(max-width:600px){.python-task-instructions{padding:16px}.python-task-title{gap:10px}.python-task-instructions p{font-size:17px}}
+.python-task-source .code-example pre {font-size:14px}
+@media(max-width:600px){.python-task-source .code-example pre{font-size:13px}}
+.python-task-check {margin-top:26px;border-left:3px solid #fff;padding:18px 20px;background:#ffffff10;border-radius:0 12px 12px 0}
+.python-task-check h3 {font-size:18px;margin:0 0 16px}
+.python-task-check p {font-size:16px;line-height:1.8;margin:16px 0 0}
+.python-task-check .code-example pre {font-size:14px}
+@media(max-width:600px){.python-task-check{padding:16px 12px}.python-task-check .code-example pre{font-size:12px}}
+
+/* Shared OOP reading layout: code and its analysis remain visible together. */
+.lesson-shell.lesson-oop:not(.python-task){max-width:1680px;width:100%;min-width:0}
+.lesson-oop:not(.python-task) .learning-block{max-width:none;padding:clamp(18px,2.5vw,38px)}
+.oop-code-discussion{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(22px,3vw,48px);align-items:start;margin-top:24px}
+.oop-code-discussion.code-only{grid-template-columns:minmax(0,1fr)}
+.oop-code-column,.oop-code-analysis{min-width:0}
+.oop-code-column{position:sticky;top:24px}
+.oop-code-column .code-example{margin:0}
+.oop-code-column .code-example>pre{font-size:14px;max-height:calc(100dvh - 200px);overflow:auto}
+.lesson-oop .oop-code-analysis .lesson-paragraph{font-size:clamp(16px,1.2vw,20px);font-weight:400;line-height:1.85;color:inherit;margin:0 0 18px}
+.lesson-oop .oop-code-analysis .oop-key-point{margin-top:0}
+.presentation-mode .oop-code-column .code-example>pre{font-size:clamp(14px,1.05vw,18px)}
+@media(max-width:1000px){.oop-code-discussion{grid-template-columns:minmax(0,1fr)}.oop-code-column{position:static}.oop-code-column .code-example>pre{max-height:none}.lesson-oop .oop-code-analysis .lesson-paragraph{font-size:16px}}
+@media(max-width:600px){.oop-code-discussion{gap:20px}.oop-code-column .code-example>pre{font-size:12px}.lesson-oop .oop-code-analysis .lesson-paragraph{font-size:15px}}
+/* Python notes reuse the OOP reading layout, in the existing Python palette. */
+.lesson-python{--highlight:#b4e6ff}
+.lesson-python .learning-block{border-color:#ffffff35}
+.lesson-python .lesson-context{border-color:#ffffff35}
+.lesson-python .answer-correct{color:#c4ffdc}
+.lesson-python .answer-incorrect{color:#ffe1be}
+.lesson-python .code-example>pre .code-line{width:max-content;min-width:100%}
+.lesson-python .code-example>pre .code-line>span:last-child{white-space:pre;overflow-wrap:normal}
+.python-inline-practice{border-top:1px solid #ffffff30;margin-top:26px;padding-top:16px}
+.python-inline-practice>summary,.python-outline>summary{cursor:pointer;font-size:14px;line-height:1.8;color:inherit;opacity:.8;padding:8px 4px}
+.python-inline-practice>summary:focus-visible,.python-outline>summary:focus-visible{outline:2px solid var(--ring);outline-offset:4px;border-radius:4px}
+.python-inline-body{padding-top:14px;min-width:0}
+.python-inline-note{font-size:13px;line-height:1.8;opacity:.8}
+.python-inline-task{border:1px solid #ffffff30;border-radius:16px;padding:clamp(14px,2vw,25px);margin-top:20px;min-width:0}
+.python-inline-task h4{font-size:19px;margin:0 0 14px}
+.python-inline-task>p{font-size:17px;line-height:1.85;margin:0 0 18px;overflow-wrap:anywhere}
+.python-expected{border-left:3px solid #fff;background:#ffffff0b;padding:12px 16px;margin-bottom:20px}
+.python-expected>span{font-size:12px;opacity:.8}
+.python-expected>pre{font:14px/1.8 'JetBrains Mono',monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:10px 0 0}
+.python-expected-error{font-size:14px;line-height:1.8;border-left:3px solid #fff;padding:10px 16px}
+.python-outline{margin:20px 0;border-block:1px solid #ffffff30;padding:10px 0}
+.python-outline nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;padding:12px 0}
+.python-outline nav button{text-align:left;justify-content:flex-start;line-height:1.7}
+.lesson-python .learning-block{scroll-margin-top:24px}
+@media(max-width:600px){.python-inline-task>p{font-size:16px}.python-outline nav{grid-template-columns:1fr}.python-inline-task{padding:14px 10px}.python-inline-practice>summary{font-size:13px}}
+.python-input{margin:20px 0;border:1px solid #ffffff35;border-radius:12px;padding:14px 18px}.python-input summary{cursor:pointer;font-size:15px}.python-input p{font-size:14px;line-height:1.7}.python-input label{display:block;font-size:14px;margin:12px 0}.python-input textarea{width:100%;max-width:100%;box-sizing:border-box;resize:vertical;background:#1e1e1e;color:#d4d4d4;font:16px/1.6 monospace;padding:14px;border:1px solid #ffffff40;border-radius:8px}.python-expected pre{white-space:pre-wrap;overflow-wrap:anywhere}
+
+.python-lesson-files{margin:20px 0}.python-lesson-files>p{font-size:14px;line-height:1.7}.python-lesson-files details{margin:12px 0;border:1px solid #ffffff35;border-radius:12px;padding:14px;min-width:0}.python-lesson-files summary{cursor:pointer;font-family:var(--mono,monospace);font-size:15px}.python-lesson-files .code-editor{margin-top:14px}.oop-code-column>.code-example+.code-example{margin-top:16px}
+
+.teacher-task-solution{margin:28px 0 0;border-top:1px solid #ffffff38;padding:18px 0 0;background:transparent}.teacher-task-solution>summary{cursor:pointer;color:inherit;font-size:16px;opacity:.85;padding:8px 0;list-style-position:inside}.teacher-task-solution[open]>summary{opacity:1}.teacher-task-solution>div{margin-top:18px}.teacher-task-solution .code-example{margin:14px 0}.teacher-task-solution p{font-size:14px;line-height:1.7}
+.code-line.is-added{background:#7ee2b81f;box-shadow:inset 3px 0 #7ee2b8;border-radius:4px}.code-line.is-added .line-number{color:#7ee2b8}.code-added-note{margin:0;padding:8px 16px;border-top:1px solid #ffffff16;font:11px 'JetBrains Mono',monospace;color:#7ee2b8}
+.code-line.is-call{background:#8ab4ff40;box-shadow:inset 3px 0 #8ab4ff;border-radius:4px}.code-line.is-call .line-number{color:#8ab4ff}

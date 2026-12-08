@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-02",
+  "lesson": "python-01-first-program",
+  "source": "live Vite/Django/SQLite, Chrome",
+  "checks": [
+    "27 theory sections",
+    "9 optional pairs",
+    "practice starts collapsed",
+    "no editors mounted while practice closed",
+    "request diagram changes explanation",
+    "quoted number has str type",
+    "rebinding preserves saved_age",
+    "execution trace retains earlier output",
+    "three attributed company cards",
+    "desktop code left / analysis right",
+    "pair opens exactly two exercises in place",
+    "actual browser Python executes learner code",
+    "second editor stays empty",
+    "draft survives close/reopen",
+    "draft survives language refetch",
+    "UZ exercise prompt",
+    "mobile code then analysis",
+    "320px no page horizontal overflow",
+    "uz all diagrams fit 320px",
+    "ru all diagrams fit 320px",
+    "five final numeric checks",
+    "server checks answer with current session/CSRF",
+    "teacher mode starts at first section",
+    "teacher reveals next without exercises",
+    "no browser runtime errors"
+  ],
+  "errors": []
+}

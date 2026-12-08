@@ -1,0 +1,667 @@
+{
+  "date": "2026-10-29T05:28:18.285Z",
+  "views": [
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-class-instance",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-class-instance",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-class-instance",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-class-instance",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-methods-state",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-methods-state",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-methods-state",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-methods-state",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-encapsulation-composition",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-encapsulation-composition",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-encapsulation-composition",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-encapsulation-composition",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-inheritance",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-inheritance",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-inheritance",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-inheritance",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-shop-project",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-shop-project",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-shop-project",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "ru",
+      "slug": "oop-shop-project",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-class-instance",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-class-instance",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-class-instance",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-class-instance",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-methods-state",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-methods-state",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-methods-state",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-methods-state",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-encapsulation-composition",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-encapsulation-composition",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-encapsulation-composition",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-encapsulation-composition",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-inheritance",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-inheritance",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-inheritance",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-inheritance",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-shop-project",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-shop-project",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-shop-project",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "slug": "oop-shop-project",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-class-instance",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-class-instance",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-class-instance",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-class-instance",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-methods-state",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-methods-state",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-methods-state",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-methods-state",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-encapsulation-composition",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-encapsulation-composition",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-encapsulation-composition",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-encapsulation-composition",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-inheritance",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-inheritance",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-inheritance",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-inheritance",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-shop-project",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-shop-project",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-shop-project",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "slug": "oop-shop-project",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-class-instance",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-class-instance",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-class-instance",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-class-instance",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-methods-state",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-methods-state",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-methods-state",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-methods-state",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-encapsulation-composition",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-encapsulation-composition",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-encapsulation-composition",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-encapsulation-composition",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-inheritance",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-inheritance",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-inheritance",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-inheritance",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-shop-project",
+      "tab": 0,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-shop-project",
+      "tab": 1,
+      "blocks": 4,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-shop-project",
+      "tab": 2,
+      "blocks": 1,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "slug": "oop-shop-project",
+      "tab": 3,
+      "blocks": 3,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "checks": {
+    "numericWrongThenCorrect": true,
+    "presentationAndNotes": true,
+    "catalogCount": 5,
+    "htmlRouteLoaded": true
+  },
+  "automated": {
+    "backend_tests": 44,
+    "frontend_tests": 47,
+    "build": "passed",
+    "django_check": "passed",
+    "migration_check": "no changes",
+    "trusted_python_examples": 20,
+    "database": "SQLite"
+  },
+  "limits": [
+    "Native Uzbek and classroom/projector acceptance pending",
+    "No PostgreSQL integration this iteration",
+    "No learner Python execution or automatic project grading",
+    "Console shop only; no payment/database/stock management"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "views": [
+    {
+      "width": 1280,
+      "lang": "ru",
+      "border": {
+        "color": "rgb(255, 255, 255)",
+        "width": "3px"
+      },
+      "keywords": 19,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "uz",
+      "border": {
+        "color": "rgb(255, 255, 255)",
+        "width": "3px"
+      },
+      "keywords": 17,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "ru",
+      "border": {
+        "color": "rgb(255, 255, 255)",
+        "width": "3px"
+      },
+      "keywords": 19,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "uz",
+      "border": {
+        "color": "rgb(255, 255, 255)",
+        "width": "3px"
+      },
+      "keywords": 17,
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

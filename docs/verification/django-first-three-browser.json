@@ -1,0 +1,36 @@
+{
+  "report": [
+    {
+      "lesson": 1,
+      "blocks": 20,
+      "stages": 10,
+      "languages": [
+        "ru",
+        "uz"
+      ],
+      "mobile320": true
+    },
+    {
+      "lesson": 2,
+      "blocks": 19,
+      "stages": 10,
+      "languages": [
+        "ru",
+        "uz"
+      ],
+      "mobile320": true
+    },
+    {
+      "lesson": 3,
+      "blocks": 18,
+      "stages": 10,
+      "languages": [
+        "ru",
+        "uz"
+      ],
+      "mobile320": true
+    }
+  ],
+  "pageErrors": [],
+  "reducedMotion": true
+}

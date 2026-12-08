@@ -1,0 +1,46 @@
+{
+  "views": [
+    {
+      "width": 1280,
+      "lang": "RU",
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "font": 20,
+      "overflow": false
+    },
+    {
+      "width": 1280,
+      "lang": "UZ",
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "font": 20,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "RU",
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "font": 17,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "lang": "UZ",
+      "tasks": 3,
+      "hints": 1,
+      "blankEditors": 2,
+      "font": 17,
+      "overflow": false
+    }
+  ],
+  "errors": [],
+  "checks": {
+    "independentRunners": true,
+    "draftsPreservedAcrossLanguage": true,
+    "legacyLinkShowsCollection": true
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "searchFocus": {
+    "inputOutline": "none",
+    "wrapperOutline": "solid",
+    "wrapperWidth": "2px"
+  },
+  "lessonCSSLines": 14,
+  "unchangedCSSRulesets": 119,
+  "mobileNotes": [
+    "html-document",
+    "html-text",
+    "html-links",
+    "html-paths",
+    "html-tables",
+    "html-forms",
+    "css-start",
+    "css-selectors",
+    "css-colors",
+    "css-typography",
+    "css-box-model",
+    "css-display",
+    "css-flexbox",
+    "css-position",
+    "css-responsive",
+    "html-css-project"
+  ],
+  "solutionMultiline": true,
+  "mobileSearchRUUZ": true,
+  "errors": []
+}

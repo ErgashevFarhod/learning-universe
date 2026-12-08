@@ -1,0 +1,838 @@
+@@ 01 ¦ Дежурный статус сервера ¦ Server holati
+RU¦В отдельном учебном проекте добавьте /health/, который отвечает строкой Server ready. Проверьте разницу между успешным ответом, неизвестным адресом и остановленным процессом. Подсказка: функцию и маршрут сегодня можно расположить в config/urls.py.
+UZ¦Alohida o‘quv loyihasida Server ready satrini qaytaradigan /health/ qo‘shing. Muvaffaqiyatli javob, noma’lum manzil va to‘xtatilgan jarayonni solishtiring. Funksiya va marshrutni hozir config/urls.py ichida yozish mumkin.
+@@ config/urls.py
+from django.contrib import admin
+from django.http import HttpResponse
+from django.urls import path
+
+
+def health(request):
+    return HttpResponse("Server ready", content_type="text/plain")
+
+
+urlpatterns = [
+    path("admin/", admin.site.urls),
+    path("health/", health, name="health"),
+]
+@@ 02 ¦ Служебный экран класса ¦ Sinfning ma’lumot sahifasi
+RU¦Добавьте /blog/help/ с текстом Open your class notes. Функцию поместите в приложение blog, а маршрут добавьте туда, где уже работает пустой путь. Корневой URLconf оставьте прежним.
+UZ¦Open your class notes matni bilan /blog/help/ qo‘shing. Funksiyani blog ilovasiga, marshrutni bo‘sh yo‘l ishlayotgan faylga yozing. Asosiy URLconf o‘zgarishsiz qolsin.
+@@ blog/views.py
+from django.http import HttpResponse
+
+
+def help_page(request):
+    return HttpResponse("Open your class notes", content_type="text/plain")
+@@ blog/urls.py
+from django.urls import path
+from . import views
+
+
+urlpatterns = [
+    path("", views.index),
+    path("help/", views.help_page, name="help"),
+]
+@@ 03 ¦ Полка с номером ¦ Raqamli javon
+RU¦Добавьте именованный маршрут /blog/shelves/3/ с числовым параметром shelf_id. Покажите Shelf 3. Проверьте reverse и убедитесь, что /blog/shelves/blue/ не выбирает этот маршрут.
+UZ¦shelf_id sonli parametri bilan nomlangan /blog/shelves/3/ marshrutini qo‘shing. Shelf 3 chiqsin. reverse ni sinang va /blog/shelves/blue/ bu marshrutga mos kelmasligini tekshiring.
+@@ blog/views.py
+from django.http import HttpResponse
+
+
+def shelf(request, shelf_id):
+    return HttpResponse(f"Shelf {shelf_id}")
+@@ blog/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("shelves/<int:shelf_id>/", views.shelf, name="shelf"),
+]
+@@ 04 ¦ Параметр доставки ¦ Yetkazish parametri
+RU¦Добавьте /blog/delivery/?city=Samarkand. Верните Ship to Samarkand и заголовок X-Delivery: demo. Без города или с пустым городом верните Choose a city со статусом 400. Сохраните другие адреса.
+UZ¦/blog/delivery/?city=Samarkand qo‘shing. Ship to Samarkand va X-Delivery: demo sarlavhasini qaytaring. Shahar yo‘q yoki bo‘sh bo‘lsa, Choose a city va 400 holatini bering. Boshqa manzillar qolsin.
+@@ blog/views.py
+from django.http import HttpResponse
+
+
+def delivery(request):
+    city = request.GET.get("city", "").strip()
+    if not city:
+        return HttpResponse("Choose a city", status=400, content_type="text/plain")
+    response = HttpResponse(f"Ship to {city}", content_type="text/plain")
+    response["X-Delivery"] = "demo"
+    return response
+@@ blog/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("delivery/", views.delivery, name="delivery"),
+]
+@@ 05 ¦ Список книг без HTML из ввода ¦ Kiritilgan HTMLsiz kitoblar ro‘yxati
+RU¦На новом /blog/books/ выведите список из двух книг. Второе название задайте как <b>Red Book</b>. Браузер должен показать угловые скобки как текст. Для пустого списка покажите No books yet.
+UZ¦Yangi /blog/books/ sahifasida ikki kitobni chiqaring. Ikkinchi nom <b>Red Book</b> bo‘lsin. Brauzer burchak qavslarni matn qilib ko‘rsatsin. Bo‘sh ro‘yxatda No books yet chiqsin.
+@@ blog/views.py
+from django.shortcuts import render
+
+
+def books(request):
+    titles = ["Blue Book", "<b>Red Book</b>"]
+    return render(request, "blog/books.html", {"titles": titles})
+@@ blog/templates/blog/books.html
+<h1>Books</h1>
+<ul>
+  {% for title in titles %}
+    <li>{{ title }}</li>
+  {% empty %}
+    <li>No books yet.</li>
+  {% endfor %}
+</ul>
+@@ blog/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("books/", views.books, name="books"),
+]
+@@ 06 ¦ Общий подвал и особый заголовок ¦ Umumiy footer va maxsus sarlavha
+RU¦Сделайте подвал с подписью Class Blog на всех страницах, а в одной статье задайте собственный заголовок вкладки. В дочернем шаблоне не дублируйте оболочку документа.
+UZ¦Barcha sahifalarga Class Blog yozuvli footer qo‘shing. Bitta maqola uchun brauzer yorlig‘i sarlavhasini almashtiring. Bola shablonda hujjat karkasini takrorlamang.
+@@ blog/templates/blog/base.html
+<!-- Add directly before the existing closing body tag. -->
+<footer>Class Blog</footer>
+@@ blog/templates/blog/detail.html
+{% extends "blog/base.html" %}
+{% block title %}Read: {{ title }}{% endblock %}
+{% block content %}
+  <h1>{{ title }}</h1>
+{% endblock %}
+@@ 07 ¦ Локальное оформление заметки ¦ Eslatma uchun mahalliy uslub
+RU¦Добавьте отдельный CSS-файл для заметки Note. Подключите через static, проверьте путь findstatic и убедитесь, что браузер делает отдельный запрос за файлом.
+UZ¦Note eslatmasi uchun alohida CSS fayl qo‘shing. static bilan ulang, findstatic bilan yo‘lni va brauzerdagi alohida so‘rovni tekshiring.
+@@ blog/static/blog/note.css
+.note {
+    padding: 1rem;
+    background: #e8effa;
+    border-left: 4px solid #3764a8;
+}
+@@ blog/templates/blog/base.html
+<!-- Add the link after site.css. The template already loads static. -->
+<link rel="stylesheet" href="{% static 'blog/note.css' %}">
+<!-- Add this in the main area before the content block. -->
+<p class="note">Note</p>
+@@ 08 ¦ Книги по полкам ¦ Javonlar bo‘yicha kitoblar
+RU¦В отдельной SQLite создайте shelf и book с внешним ключом. Добавьте две полки и две книги на первую. Покажите названия книг рядом с названием полки. В итоговом SELECT должно быть две строки.
+UZ¦Alohida SQLite da shelf va tashqi kalitli book yarating. Ikki javon va birinchi javonga ikki kitob qo‘shing. Kitob nomi yonida javon nomini chiqaring. SELECT ikki qator bersin.
+@@ shelves.sql
+PRAGMA foreign_keys = ON;
+CREATE TABLE shelf (id INTEGER PRIMARY KEY, name TEXT NOT NULL);
+CREATE TABLE book (
+    id INTEGER PRIMARY KEY,
+    title TEXT NOT NULL,
+    shelf_id INTEGER NOT NULL REFERENCES shelf(id)
+);
+INSERT INTO shelf VALUES (1, 'Blue'), (2, 'Red');
+INSERT INTO book VALUES (1, 'Python', 1), (2, 'Django', 1);
+SELECT book.title, shelf.name
+FROM book JOIN shelf ON shelf.id = book.shelf_id
+ORDER BY book.id;
+@@ 09 ¦ Карточка книги в базе ¦ Bazadagi kitob kartasi
+RU¦Добавьте в blog модель Book с коротким названием, необязательными заметками и признаком available, который по умолчанию True. Сохраните одну книгу и проверьте её отображение в shell.
+UZ¦blog ga qisqa nom, ixtiyoriy eslatma va standart True qiymatli available bilan Book modelini qo‘shing. Bitta kitob saqlab, shellda ko‘rinishini tekshiring.
+@@ blog/models.py
+# Append below Post and run makemigrations and migrate.
+class Book(models.Model):
+    title = models.CharField(max_length=80)
+    notes = models.TextField(blank=True)
+    available = models.BooleanField(default=True)
+
+    def __str__(self):
+        return self.title
+@@ 10 ¦ Отметка на старых записях ¦ Eski yozuvlarga belgi
+RU¦В копии после занятия 10 добавьте к Post поле needs_review, True по умолчанию. Старый опубликованный пост должен получить False, старый черновик True. Сохраните оба id. Сначала создайте поле, затем заполните существующие записи.
+UZ¦10-darsdan keyingi nusxada Post ga standart True qiymatli needs_review qo‘shing. Eski e’lon False, eski qoralama True olsin. Ikkala id saqlansin. Avval maydon, keyin mavjud yozuvlarni to‘ldirish.
+@@ blog/migrations/0003_post_needs_review.py
+from django.db import migrations, models
+
+
+def mark_published(apps, schema_editor):
+    Post = apps.get_model("blog", "Post")
+    Post.objects.using(schema_editor.connection.alias).filter(published=True).update(needs_review=False)
+
+
+class Migration(migrations.Migration):
+    dependencies = [("blog", "0002_post_summary")]
+    operations = [
+        migrations.AddField("post", "needs_review", models.BooleanField(default=True)),
+        migrations.RunPython(mark_published, migrations.RunPython.noop),
+    ]
+@@ blog/models.py
+# Field declaration inside Post:
+needs_review = models.BooleanField(default=True)
+@@ 11 ¦ Удобная админка редактора ¦ Muharrir uchun qulay admin
+RU¦В админке сделайте summary видимым в таблице. Поиск должен находить совпадения в заголовке или кратком описании. Оставьте фильтр публикации и проверьте его вместе с поиском.
+UZ¦Admin jadvaliga summary ni chiqaring. Qidiruv sarlavha yoki qisqa tavsifdan topsin. E’lon filtrini qoldirib, qidiruv bilan birga sinang.
+@@ blog/admin.py
+from django.contrib import admin
+from .models import Post
+
+
+@admin.register(Post)
+class PostAdmin(admin.ModelAdmin):
+    list_display = ("title", "summary", "published", "created_at")
+    list_filter = ("published",)
+    search_fields = ("title", "summary")
+@@ 12 ¦ Черновики через ORM ¦ ORM orqali qoralamalar
+RU¦В shell добавьте два разных черновика. Выведите заголовки именно созданных записей по их id, в алфавитном порядке. Убедитесь, что они сохранились после закрытия shell.
+UZ¦Shellda ikki xil qoralama qo‘shing. Aynan yaratilgan yozuvlarning sarlavhalarini id bo‘yicha olib, alifbo tartibida chiqaring. Shell yopilganda ham saqlanishini tekshiring.
+@@ draft_titles.py
+from blog.models import Post
+
+first = Post.objects.create(title="Travel Notes", body="Day one")
+second = Post.objects.create(title="Book Notes", body="Chapter one")
+titles = Post.objects.filter(pk__in=[first.pk, second.pk]).order_by("title").values_list("title", flat=True)
+print(list(titles))
+@@ 13 ¦ Подборка свежих заметок ¦ So‘nggi eslatmalar to‘plami
+RU¦На главной блога покажите только две последние опубликованные записи. С более свежим черновиком результат должен остаться прежним. Чужих путей менять не нужно.
+UZ¦Blog boshida faqat so‘nggi ikkita e’lonni chiqaring. Yangiroq qoralama bilan natija o‘zgarmasin. Boshqa manzillarga tegmang.
+@@ blog/views.py
+from django.shortcuts import render
+from .models import Post
+
+
+def index(request):
+    posts = Post.objects.filter(published=True).order_by("-created_at", "-pk")[:2]
+    return render(request, "blog/index.html", {"posts": posts})
+@@ 14 ¦ Вернуть один пост в черновики ¦ Bitta postni qoralamaga qaytarish
+RU¦Создайте два временных опубликованных поста. Переведите только второй в черновик и проверьте оба флага после перечитывания базы. Уберите только тестовые записи в конце.
+UZ¦Ikki vaqtinchalik e’lon yarating. Faqat ikkinchisini qoralamaga o‘tkazib, bazadan qayta o‘qigach ikki belgini tekshiring. Oxirida faqat sinov yozuvlarini o‘chiring.
+@@ draft_one.py
+from blog.models import Post
+
+first = Post.objects.create(title="First Test", body="Hello", published=True)
+second = Post.objects.create(title="Second Test", body="Hello", published=True)
+second.published = False
+second.save(update_fields=["published"])
+first.refresh_from_db()
+second.refresh_from_db()
+print(first.published, second.published)
+Post.objects.filter(pk__in=[first.pk, second.pk]).delete()
+@@ 15 ¦ Освободить категорию ¦ Kategoriyani bo‘shatish
+RU¦Создайте категорию Trial и временный пост. Перенесите его в Guides и удалите только созданную Trial. Убедитесь, что пост сохранился. Если Trial уже есть, для опыта выберите другое имя.
+UZ¦Trial kategoriyasi va vaqtinchalik post yarating. Postni Guides ga o‘tkazing va faqat yaratilgan Trial ni o‘chiring. Post qolganini tekshiring. Trial mavjud bo‘lsa, tajriba uchun boshqa nom tanlang.
+@@ move_post.py
+from blog.models import Category, Post
+
+trial = Category.objects.create(name="Trial")
+guides, _ = Category.objects.get_or_create(name="Guides")
+post = Post.objects.create(title="First Guide", body="Hello", category=trial)
+post.category = guides
+post.save(update_fields=["category"])
+trial.delete()
+print(Post.objects.get(pk=post.pk).category.name)
+@@ 16 ¦ Посчитать статьи категории ¦ Kategoriya maqolalarini sanash
+RU¦Через обратную связь выведите, сколько опубликованных постов в Guides. Затем найдите их из Post по category__name и сравните. Проверьте категорию с черновиком.
+UZ¦Teskari bog‘lanish orqali Guides dagi e’lon qilingan postlar sonini chiqaring. Keyin Post dan category__name orqali topib solishtiring. Qoralamali kategoriyani tekshiring.
+@@ count_guides.py
+from blog.models import Category, Post
+
+guides, _ = Category.objects.get_or_create(name="Guides")
+print(guides.posts.filter(published=True).count())
+print(Post.objects.filter(category__name="Guides", published=True).count())
+@@ 17 ¦ Проверка кода полки ¦ Javon kodini tekshirish
+RU¦Создайте ShelfForm с полем code. Принимайте ровно три символа после удаления крайних пробелов. Запретите код, состоящий только из цифр. A12 проходит, 123 и A1 не проходят.
+UZ¦code maydonli ShelfForm yarating. Chetdagi bo‘shliqlar olingach aynan uch belgi qabul qiling. Faqat raqamli kodni taqiqlang. A12 o‘tadi, 123 va A1 o‘tmaydi.
+@@ blog/forms.py
+from django import forms
+
+
+class ShelfForm(forms.Form):
+    code = forms.CharField(min_length=3, max_length=3)
+
+    def clean_code(self):
+        code = self.cleaned_data["code"]
+        if code.isdecimal():
+            raise forms.ValidationError("Use at least one letter or symbol.")
+        return code
+@@ 18 ¦ Отправить имя для приветствия ¦ Salomlashish uchun ism yuborish
+RU¦Добавьте /blog/hello-form/. GET показывает поле name, пустой POST оставляет ошибку, валидный POST перенаправляет в блог. Используйте уже имеющийся blog/form.html с CSRF.
+UZ¦/blog/hello-form/ qo‘shing. GET name maydonini ko‘rsatsin, bo‘sh POST xato qoldirsin, to‘g‘ri POST blogga yuborsin. Mavjud CSRF li blog/form.html dan foydalaning.
+@@ blog/views.py
+from django import forms
+from django.shortcuts import redirect, render
+
+
+class GreetingForm(forms.Form):
+    name = forms.CharField(max_length=40)
+
+
+def hello_form(request):
+    form = GreetingForm(request.POST) if request.method == "POST" else GreetingForm()
+    if request.method == "POST" and form.is_valid():
+        return redirect("blog:index")
+    return render(request, "blog/form.html", {"form": form})
+@@ blog/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("hello-form/", views.hello_form, name="hello-form"),
+]
+@@ 19 ¦ Быстрый черновик с двумя полями ¦ Ikki maydonli tez qoralama
+RU¦Замените форму suggest на упрощённую: только title и body. category и published из POST не должны применяться. Проверьте сохранённый Post в shell.
+UZ¦suggest formasini soddalashtiring: faqat title va body. POST dagi category va published ishlatilmasin. Saqlangan Post ni shellda tekshiring.
+@@ blog/forms.py
+from django import forms
+from .models import Post
+
+
+class QuickDraftForm(forms.ModelForm):
+    class Meta:
+        model = Post
+        fields = ("title", "body")
+@@ blog/views.py
+from django.shortcuts import redirect, render
+from .forms import QuickDraftForm
+
+
+def suggest(request):
+    form = QuickDraftForm(request.POST if request.method == "POST" else None)
+    if request.method == "POST" and form.is_valid():
+        form.save()
+        return redirect("blog:index")
+    return render(request, "blog/form.html", {"form": form})
+@@ 20 ¦ Предпросмотр первой строки ¦ Birinchi qatorni ko‘rish
+RU¦На существующей странице загрузки покажите только первую строку принятого UTF-8 файла. Если файл пустой или первая строка пустая, покажите No first line. Остальные проверки сохраните.
+UZ¦Mavjud yuklash sahifasida UTF-8 faylning faqat birinchi qatorini chiqaring. Fayl yoki birinchi qator bo‘sh bo‘lsa, No first line ko‘rsating. Qolgan tekshiruvlar qolsin.
+@@ blog/views.py
+from django.shortcuts import render
+from .forms import TextUploadForm
+
+
+def upload(request):
+    if request.method == "POST":
+        form = TextUploadForm(request.POST, request.FILES)
+        if form.is_valid():
+            first_line = form.text.split("\n", 1)[0].rstrip("\r")
+            return render(request, "blog/upload.html", {"form": form, "text": first_line or "No first line"})
+    else:
+        form = TextUploadForm()
+    return render(request, "blog/upload.html", {"form": form})
+@@ blog/forms.py
+# In the existing TextUploadForm, replace only the field declaration.
+document = forms.FileField(allow_empty_file=True)
+@@ 21 ¦ Статистика публичного блога ¦ Ochiq blog statistikasi
+RU¦Добавьте /blog/stats/ с общим числом опубликованных постов. Добавление черновика не должно менять число. Проверьте два состояния на отдельной базе.
+UZ¦/blog/stats/ da e’lon qilingan postlarning umumiy sonini chiqaring. Qoralama qo‘shilsa son o‘zgarmasin. Ikki holatni alohida bazada sinang.
+@@ blog/views.py
+from django.http import HttpResponse
+from .models import Post
+
+
+def stats(request):
+    count = Post.objects.filter(published=True).count()
+    return HttpResponse(f"Published posts: {count}", content_type="text/plain")
+@@ blog/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("stats/", views.stats, name="stats"),
+]
+@@ 22 ¦ Спроектировать смену состояния ¦ Holat almashishini loyihalash
+RU¦На чистом Python опишите минимальное правило черновика: автор может опубликовать свою запись, другой участник не может. Покажите пример обоих исходов. На следующем занятии это правило превратится в требования к view.
+UZ¦Oddiy Pythonda qoralama qoidasini yozing: muallif o‘z yozuvini e’lon qila oladi, boshqa a’zo qila olmaydi. Ikki natijani ko‘rsating. Keyin bu qoida view talabi bo‘ladi.
+@@ publishing_rule.py
+def can_publish(author_id, actor_id):
+    return actor_id is not None and actor_id == author_id
+
+
+assert can_publish(7, 7)
+assert not can_publish(7, 8)
+assert not can_publish(7, None)
+@@ 23 ¦ Две страницы с одной навигацией ¦ Bitta navigatsiyali ikki sahifa
+RU¦Добавьте /press/guide/ с подписью Reading Guide. Создайте отдельный шаблон, унаследуйте меню и добавьте ссылку Guide в base. На обеих страницах ссылки должны работать.
+UZ¦Reading Guide yozuvi bilan /press/guide/ qo‘shing. Alohida shablon yarating, menyuni meros qiling va base ga Guide havolasini qo‘shing. Havolalar ikkala sahifada ishlasin.
+@@ press/views.py
+from django.shortcuts import render
+
+
+def guide(request):
+    return render(request, "press/guide.html")
+@@ press/templates/press/guide.html
+{% extends "press/base.html" %}
+{% block title %}Reading Guide{% endblock %}
+{% block content %}<h1>Reading Guide</h1>{% endblock %}
+@@ press/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("guide/", views.guide, name="guide"),
+]
+@@ press/templates/press/base.html
+<!-- Append inside nav. -->
+<a href="{% url 'press:guide' %}">Guide</a>
+@@ 24 ¦ Необязательное краткое описание ¦ Ixtiyoriy qisqa tavsif
+RU¦В отдельной копии добавьте к Story короткий tagline до 60 символов. Существующие записи должны сохраниться, пустое значение допустимо. Проверьте старый id после migrate.
+UZ¦Alohida nusxada Story ga 60 belgigacha tagline qo‘shing. Eski yozuvlar qolsin, bo‘sh qiymat mumkin. migrate dan so‘ng eski id ni tekshiring.
+@@ press/migrations/0002_story_tagline.py
+from django.db import migrations, models
+
+
+class Migration(migrations.Migration):
+    dependencies = [("press", "0001_initial")]
+    operations = [
+        migrations.AddField("story", "tagline", models.CharField(max_length=60, blank=True, default="")),
+    ]
+@@ press/models.py
+# Field declaration inside Story:
+tagline = models.CharField(max_length=60, blank=True, default="")
+@@ 25 ¦ Алфавитная подборка ¦ Alifbo tartibidagi to‘plam
+RU¦Дайте /press/?sort=title алфавитный порядок и оставьте обычный порядок по дате. Не передавайте произвольное имя поля в order_by. Черновики не должны появляться.
+UZ¦/press/?sort=title alifbo tartibini bersin, odatiy sana tartibi qolsin. order_by ga ixtiyoriy maydon nomini uzatmang. Qoralamalar chiqmasin.
+@@ press/views.py
+from django.shortcuts import render
+from .models import Story
+
+
+def story_list(request):
+    stories = Story.objects.filter(published=True)
+    if request.GET.get("sort") == "title":
+        stories = stories.order_by("title", "pk")
+    else:
+        stories = stories.order_by("-created_at", "-pk")
+    return render(request, "press/list.html", {"stories": stories})
+@@ 26 ¦ Короткая ссылка на историю ¦ Hikoyaga qisqa havola
+RU¦Добавьте /press/go/<slug>/, который находит только опубликованную историю и перенаправляет на её обычный адрес. Проверьте неизвестный slug и черновик.
+UZ¦/press/go/<slug>/ faqat e’lon qilingan hikoyani topib, oddiy manziliga yuborsin. Noma’lum slug va qoralamani tekshiring.
+@@ press/views.py
+from django.shortcuts import get_object_or_404, redirect
+from .models import Story
+
+
+def story_shortcut(request, slug):
+    story = get_object_or_404(Story, slug=slug, published=True)
+    return redirect(story)
+@@ press/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("go/<slug:slug>/", views.story_shortcut, name="shortcut"),
+]
+@@ 27 ¦ Полезное сообщение формы ¦ Formaning foydali xabari
+RU¦Форма создания должна объяснять, что slug — часть ссылки. Запретите slug preview и оставьте обычную проверку уникальности. Введите preview, затем допустимый новый slug.
+UZ¦Yaratish formasi slug havolaning qismi ekanini aytsin. preview ni taqiqlang va noyoblik tekshiruvini qoldiring. Avval preview, keyin to‘g‘ri slug yuboring.
+@@ press/forms.py
+from django import forms
+from .models import Story
+
+
+class StoryForm(forms.ModelForm):
+    class Meta:
+        model = Story
+        fields = ("title", "slug", "body", "published")
+        help_texts = {"slug": "This value becomes part of the story link."}
+
+    def clean_slug(self):
+        slug = self.cleaned_data["slug"]
+        if slug == "preview":
+            raise forms.ValidationError("Choose another link name.")
+        return slug
+@@ 28 ¦ Изменить только заголовок ¦ Faqat sarlavhani o‘zgartirish
+RU¦Сделайте отдельный экран переименования для staff. Сохраните только title существующей истории. Если из формы вручную передать body или slug, они не должны измениться.
+UZ¦Staff uchun alohida qayta nomlash sahifasi yarating. Mavjud hikoyaning faqat title maydonini saqlang. Qo‘lda body yoki slug yuborilsa, ular o‘zgarmasin.
+@@ press/forms.py
+from django import forms
+from .models import Story
+
+
+class RenameStoryForm(forms.ModelForm):
+    class Meta:
+        model = Story
+        fields = ("title",)
+@@ press/views.py
+from django.contrib.admin.views.decorators import staff_member_required
+from django.shortcuts import get_object_or_404, redirect, render
+from .forms import RenameStoryForm
+from .models import Story
+
+
+@staff_member_required
+def story_rename(request, slug):
+    story = get_object_or_404(Story, slug=slug)
+    form = RenameStoryForm(request.POST if request.method == "POST" else None, instance=story)
+    if request.method == "POST" and form.is_valid():
+        form.save()
+        return redirect("press:list")
+    return render(request, "press/form.html", {"form": form, "heading": "Rename Story"})
+@@ press/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("stories/<slug:slug>/rename/", views.story_rename, name="rename"),
+]
+@@ 29 ¦ Вернуть в черновики через кнопку ¦ Tugma bilan qoralamaga qaytarish
+RU¦Добавьте действие Unpublish для staff. GET должен вернуть 405, POST с токеном меняет published на False, сама запись остаётся в базе. Поместите отдельную форму на странице публикации.
+UZ¦Staff uchun Unpublish amalini qo‘shing. GET 405 bersin, tokenli POST published ni False qilsin, yozuv bazada qolsin. Nashr sahifasiga alohida forma qo‘ying.
+@@ press/views.py
+from django.contrib.admin.views.decorators import staff_member_required
+from django.shortcuts import get_object_or_404, redirect
+from django.views.decorators.http import require_POST
+from .models import Story
+
+
+@staff_member_required
+@require_POST
+def story_unpublish(request, slug):
+    story = get_object_or_404(Story, slug=slug)
+    story.published = False
+    story.save(update_fields=["published"])
+    return redirect("press:list")
+@@ press/templates/press/detail.html
+<!-- Add in story_actions. -->
+{% if user.is_staff and story.published %}
+  <form method="post" action="{% url 'press:unpublish' story.slug %}">
+    {% csrf_token %}
+    <button type="submit">Unpublish</button>
+  </form>
+{% endif %}
+@@ press/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("stories/<slug:slug>/unpublish/", views.story_unpublish, name="unpublish"),
+]
+@@ 30 ¦ Правило для учебного имени ¦ O‘quvchi nomi qoidasi
+RU¦Для отдельного учебного сайта принимайте имена минимум из трёх символов. Сохраните проверку занятости имени и паролей Django. Проверьте al, alex и повтор alex.
+UZ¦Alohida o‘quv saytida kamida uch belgili nom qabul qiling. Django ning nom bandligi va parol tekshiruvlarini saqlang. al, alex va takroriy alex ni sinang.
+@@ press/forms.py
+from django import forms
+from django.contrib.auth.forms import UserCreationForm
+
+
+class ClassSignupForm(UserCreationForm):
+    def clean_username(self):
+        username = super().clean_username()
+        if len(username) < 3:
+            raise forms.ValidationError("Use at least three characters.")
+        return username
+@@ press/views.py
+from django.shortcuts import redirect, render
+from .forms import ClassSignupForm
+
+
+def signup(request):
+    form = ClassSignupForm(request.POST if request.method == "POST" else None)
+    if request.method == "POST" and form.is_valid():
+        form.save()
+        return redirect("press:list")
+    return render(request, "press/form.html", {"form": form, "heading": "Sign Up"})
+@@ 31 ¦ Закрытая читательская полка ¦ Yopiq o‘quvchi javoni
+RU¦Добавьте /press/shelf/ для вошедших. Гость должен перейти на логин и вернуться на полку после входа. На самой полке покажите имя пользователя.
+UZ¦Kirganlar uchun /press/shelf/ qo‘shing. Mehmon loginga o‘tib, kirgach javonga qaytsin. Javonda foydalanuvchi nomini chiqaring.
+@@ press/views.py
+from django.contrib.auth.decorators import login_required
+from django.shortcuts import render
+
+
+@login_required
+def shelf(request):
+    return render(request, "press/shelf.html")
+@@ press/templates/press/shelf.html
+{% extends "press/base.html" %}
+{% block content %}<h1>{{ user.username }}'s Shelf</h1>{% endblock %}
+@@ press/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("shelf/", views.shelf, name="shelf"),
+]
+@@ 32 ¦ Опубликовать свой черновик ¦ O‘z qoralamasini e’lon qilish
+RU¦Добавьте отдельную POST-кнопку Publish. Владелец публикует свою запись, другой аккаунт получает 404. Не принимайте id автора из формы. После успеха откройте историю.
+UZ¦Alohida POST Publish tugmasini qo‘shing. Ega o‘z yozuvini e’lon qiladi, boshqa akkaunt 404 oladi. Formadan muallif id sini olmang. Muvaffaqiyatdan keyin hikoyani oching.
+@@ press/views.py
+from django.contrib.auth.decorators import login_required
+from django.shortcuts import get_object_or_404, redirect
+from django.views.decorators.http import require_POST
+from .models import Story
+
+
+@login_required
+@require_POST
+def story_publish(request, slug):
+    story = get_object_or_404(Story, slug=slug, author=request.user)
+    story.published = True
+    story.save(update_fields=["published"])
+    return redirect(story)
+@@ press/templates/press/detail.html
+<!-- Add in story_actions. -->
+{% if user.is_authenticated and user.pk == story.author_id and not story.published %}
+  <form method="post" action="{% url 'press:publish' story.slug %}">
+    {% csrf_token %}
+    <button type="submit">Publish</button>
+  </form>
+{% endif %}
+@@ press/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("stories/<slug:slug>/publish/", views.story_publish, name="publish"),
+]
+@@ 33 ¦ Счётчик своих черновиков ¦ O‘z qoralamalari hisoblagichi
+RU¦На странице профиля покажите число черновиков текущего автора. Создайте черновик у другого аккаунта: число первого автора не должно поменяться.
+UZ¦Profil sahifasida joriy muallif qoralamalari sonini ko‘rsating. Boshqa akkauntga qoralama yarating: birinchi muallif soni o‘zgarmasin.
+@@ press/views.py
+from django.contrib.auth.decorators import login_required
+from django.shortcuts import render
+
+
+@login_required
+def profile(request):
+    stories = request.user.stories.order_by("-created_at", "-pk")
+    return render(request, "press/profile.html", {
+        "stories": stories, "draft_count": stories.filter(published=False).count(),
+    })
+@@ press/templates/press/profile.html
+<!-- Add below the page heading. -->
+<p>Drafts: {{ draft_count }}</p>
+@@ 34 ¦ Портретная обложка ¦ Tik muqova
+RU¦Оставьте прежние проверки обложек. Для новых файлов дополнительно требуйте, чтобы высота была не меньше ширины. Проверьте прямоугольные портрет и пейзаж, затем сохраните старую историю без замены файла.
+UZ¦Muqovaning eski tekshiruvlarini qoldiring. Yangi faylda balandlik enidan kichik bo‘lmasin. Tik va yotiq to‘rtburchak rasmlarni sinang, keyin eski hikoyani faylni almashtirmay saqlang.
+@@ press/forms.py
+from django import forms
+from .models import Story
+
+
+class StoryForm(forms.ModelForm):
+    class Meta:
+        model = Story
+        fields = ("title", "slug", "body", "cover", "published")
+
+    def clean_cover(self):
+        cover = self.cleaned_data.get("cover")
+        if not cover or "cover" not in self.files:
+            return cover
+        width, height = cover.image.size
+        if cover.size > 2 * 1024 * 1024 or max(width, height) > 2400:
+            raise forms.ValidationError("Choose a smaller image.")
+        if cover.image.format not in {"PNG", "JPEG"}:
+            raise forms.ValidationError("Choose a PNG or JPEG image.")
+        if height < width:
+            raise forms.ValidationError("Choose a portrait or square image.")
+        return cover
+@@ 35 ¦ Обсуждения двух историй ¦ Ikki hikoya muhokamasi
+RU¦Создайте две отдельные временные истории. Добавьте к ним два и один комментарий соответственно. Удалите первую и проверьте, что комментарий второй сохранился.
+UZ¦Ikki alohida vaqtinchalik hikoya yarating. Birinchiga ikki, ikkinchiga bir izoh qo‘shing. Birinchisini o‘chirib, ikkinchisining izohi qolganini tekshiring.
+@@ discussion_counts.py
+from press.models import Comment, Story
+
+first = Story.objects.create(title="Blue", slug="temporary-blue", body="Hello")
+second = Story.objects.create(title="Red", slug="temporary-red", body="Hello")
+Comment.objects.create(story=first, body="One")
+Comment.objects.create(story=first, body="Two")
+Comment.objects.create(story=second, body="One")
+print(first.comments.count(), second.comments.count())
+first.delete()
+print(second.comments.count())
+@@ 36 ¦ Ограничить пустые ответы ¦ Bo‘sh javoblarni cheklash
+RU¦Разрешайте комментарий не короче пяти символов после очистки пробелов. Не меняйте проверку пользователя и выбор истории. Проверьте " Hi " и "Nice story".
+UZ¦Bo‘shliqlar olingach kamida besh belgili izohga ruxsat bering. Foydalanuvchi tekshiruvi va hikoya tanlovini o‘zgartirmang. " Hi " va "Nice story" ni sinang.
+@@ press/forms.py
+from django import forms
+from .models import Comment
+
+
+class CommentForm(forms.ModelForm):
+    body = forms.CharField(min_length=5, max_length=300)
+
+    class Meta:
+        model = Comment
+        fields = ("body",)
+@@ 37 ¦ Истории без рубрики ¦ Bo‘limsiz hikoyalar
+RU¦Добавьте фильтр Without category. Обычные значения News и All должны продолжать работать, а неизвестный slug по-прежнему давать 404. Не показывайте черновики.
+UZ¦Without category filtrini qo‘shing. News va All ishlashda davom etsin, noma’lum slug 404 bersin. Qoralamalar ko‘rinmasin.
+@@ press/views.py
+from django.shortcuts import get_object_or_404, render
+from .models import Category, Story
+
+
+def story_list(request):
+    category_slug = request.GET.get("category", "")
+    stories = Story.objects.filter(published=True).select_related("category").order_by("-created_at", "-pk")
+    if category_slug == "_none":
+        stories = stories.filter(category__isnull=True)
+    elif category_slug:
+        category = get_object_or_404(Category, slug=category_slug)
+        stories = stories.filter(category=category)
+    return render(request, "press/list.html", {
+        "stories": stories, "categories": Category.objects.order_by("name", "pk"),
+        "category_slug": category_slug,
+    })
+@@ press/templates/press/list.html
+<!-- Add after the All option. -->
+<option value="_none"{% if category_slug == "_none" %} selected{% endif %}>Without category</option>
+@@ 38 ¦ Узкий поиск по заголовкам ¦ Sarlavha bo‘yicha tor qidiruv
+RU¦Добавьте необязательную галочку Title only. С ней ищем только в title, без неё в title или body. Категория и публикация остаются условиями во всех случаях.
+UZ¦Ixtiyoriy Title only belgisi qo‘shing. Belgi bilan faqat title, usiz title yoki body bo‘yicha qidiring. Kategoriya va e’lon holati barcha holatda saqlansin.
+@@ press/views.py
+from django.db.models import Q
+from django.shortcuts import get_object_or_404, render
+from .models import Category, Story
+
+
+def story_list(request):
+    category_slug = request.GET.get("category", "")
+    stories = Story.objects.filter(published=True).select_related("category").order_by("-created_at", "-pk")
+    if category_slug:
+        stories = stories.filter(category=get_object_or_404(Category, slug=category_slug))
+    query = request.GET.get("q", "").strip()[:100]
+    title_only = request.GET.get("title_only") == "1"
+    if query:
+        query_filter = Q(title__icontains=query)
+        if not title_only:
+            query_filter |= Q(body__icontains=query)
+        stories = stories.filter(query_filter)
+    return render(request, "press/list.html", {
+        "stories": stories, "categories": Category.objects.order_by("name", "pk"),
+        "category_slug": category_slug, "query": query, "title_only": title_only,
+    })
+@@ press/templates/press/list.html
+<!-- Add inside the existing GET form. -->
+<label>
+  <input type="checkbox" name="title_only" value="1"{% if title_only %} checked{% endif %}>
+  Title only
+</label>
+@@ 39 ¦ Выбор размера страницы ¦ Sahifa hajmini tanlash
+RU¦Поддержите ?size=3 и ?size=5, остальные значения заменяйте на 5. Переход Next сохраняет size, q и category. Проверьте семь совпадений.
+UZ¦?size=3 va ?size=5 ni qo‘llang, boshqa qiymatlarda 5 ishlating. Next size, q va category ni saqlasin. Yetti moslikni tekshiring.
+@@ press/views.py
+from django.core.paginator import Paginator
+
+
+def paginate_stories(request, stories):
+    size = 3 if request.GET.get("size") == "3" else 5
+    return Paginator(stories, size).get_page(request.GET.get("page"))
+
+
+# In the existing story_list(), set the page context value to:
+# "page": paginate_stories(request, stories),
+# The template's querystring tag already preserves size, q and category.
+@@ 40 ¦ Проверка поиска без утечки ¦ Qoralamasiz qidiruv tekshiruvi
+RU¦Создайте опубликованную и скрытую историю с одним общим словом в заголовке. Напишите короткую проверку Django Client, что гость находит одну и не видит другую.
+UZ¦Sarlavhasida bitta umumiy so‘z bo‘lgan e’lon va qoralama yarating. Django Client bilan mehmon birinchisini topib, ikkinchisini ko‘rmasligini tekshiring.
+@@ press/test_search.py
+from django.test import TestCase
+from django.urls import reverse
+from .models import Story
+
+
+class SearchTests(TestCase):
+    def test_search_does_not_show_draft(self):
+        Story.objects.create(title="Blue Book", slug="blue", body="Hello", published=True)
+        Story.objects.create(title="Red Book", slug="red", body="Hello")
+        response = self.client.get(reverse("press:list"), {"q": "Book"})
+        self.assertContains(response, "Blue Book")
+        self.assertNotContains(response, "Red Book")
+@@ 41 ¦ Простая страница на TemplateView ¦ TemplateView bilan oddiy sahifa
+RU¦Добавьте /press/rules/ через TemplateView. Гость должен видеть правила. Используйте базовый макет и именованный маршрут. Объясните, почему здесь не нужен get_queryset.
+UZ¦TemplateView orqali /press/rules/ qo‘shing. Mehmon qoidalarni ko‘rsin. Asosiy maket va nomlangan marshrutdan foydalaning. get_queryset nega kerak emasligini ayting.
+@@ press/urls.py
+from django.views.generic import TemplateView
+
+# Append to the existing URLconf.
+urlpatterns += [
+    path("rules/", TemplateView.as_view(template_name="press/rules.html"), name="rules"),
+]
+@@ press/templates/press/rules.html
+{% extends "press/base.html" %}
+{% block content %}
+  <h1>Reading Room Rules</h1>
+  <p>Keep comments kind and useful.</p>
+{% endblock %}
+@@ 42 ¦ Граница поля комментария ¦ Izoh maydoni chegarasi
+RU¦Напишите тесты на 300 и 301 символ. Первый комментарий должен быть принят формой, второй должен дать ошибку длины.
+UZ¦300 va 301 belgi uchun test yozing. Birinchi izoh formadan o‘tsin, ikkinchisi uzunlik xatosini bersin.
+@@ press/test_comment_length.py
+from django.test import SimpleTestCase
+from .forms import CommentForm
+
+
+class CommentLengthTests(SimpleTestCase):
+    def test_300_characters_are_allowed(self):
+        self.assertTrue(CommentForm({"body": "a" * 300}).is_valid())
+
+    def test_301_characters_are_rejected(self):
+        form = CommentForm({"body": "a" * 301})
+        self.assertFalse(form.is_valid())
+        self.assertEqual(form.errors.as_data()["body"][0].code, "max_length")
+@@ 43 ¦ Черновик не принимает комментарии ¦ Qoralama izoh qabul qilmaydi
+RU¦Даже вошедший автор не должен писать комментарий под своим черновиком. Напишите тест прямого POST. Проверьте статус 404 и отсутствие записи Comment.
+UZ¦Kirgan muallif ham o‘z qoralamasiga izoh yoza olmasin. Bevosita POST testini yozing. 404 va Comment yaratilmaganini tekshiring.
+@@ press/test_draft_comments.py
+from django.contrib.auth import get_user_model
+from django.test import TestCase
+from django.urls import reverse
+from .models import Comment, Story
+
+
+class DraftCommentTests(TestCase):
+    def test_draft_rejects_own_comment(self):
+        author = get_user_model().objects.create_user("alex")
+        Story.objects.create(title="Draft", slug="draft", body="Hello", author=author)
+        self.client.force_login(author)
+        response = self.client.post(reverse("press:comment-create", args=["draft"]), {"body": "Hello"})
+        self.assertEqual(response.status_code, 404)
+        self.assertFalse(Comment.objects.exists())
+@@ 44 ¦ Ссылка восстановления со страницы ошибки ¦ Xato sahifasidan qaytish havolasi
+RU¦Убедитесь, что 404 содержит рабочую ссылку на список. Напишите тест, который открывает неизвестный slug истории и затем проверяет ответ адреса из этой ссылки.
+UZ¦404 sahifasi ro‘yxatga ishchi havola berishini tekshiring. Noma’lum slug ni ochadigan va havola manzili javobini tekshiradigan test yozing.
+@@ press/test_error_navigation.py
+from django.test import TestCase, override_settings
+from django.urls import reverse
+
+
+class ErrorNavigationTests(TestCase):
+    @override_settings(DEBUG=False)
+    def test_missing_story_links_back_to_list(self):
+        listing = reverse("press:list")
+        response = self.client.get(reverse("press:detail", args=["unknown"]))
+        self.assertContains(response, f'href="{listing}"', status_code=404)
+        self.assertEqual(self.client.get(listing).status_code, 200)
+@@ 45 ¦ Самостоятельно: свежая история ¦ Mustaqil: so‘nggi hikoya
+RU¦Добавьте /press/latest/. Если есть опубликованные истории, откройте самую свежую. Иначе перенаправьте на список. Черновик новее публикации не должен изменить результат.
+UZ¦/press/latest/ qo‘shing. E’lon qilingan hikoyalar bo‘lsa, eng yangisini oching. Aks holda ro‘yxatga yuboring. Nashrdan yangi qoralama natijani o‘zgartirmasin.
+@@ press/views.py
+from django.shortcuts import redirect
+from .models import Story
+
+
+def latest(request):
+    story = Story.objects.filter(published=True).order_by("-created_at", "-pk").first()
+    return redirect(story if story else "press:list")
+@@ press/urls.py
+# Append to the existing URLconf.
+urlpatterns += [
+    path("latest/", views.latest, name="latest"),
+]
+@@ 46 ¦ Регрессия на неизвестном номере страницы ¦ Noma’lum sahifa raqami regressiyasi
+RU¦В учебной копии найдите, что происходит при page=abc. Напишите регрессионный тест, который ждёт первую страницу и прежние параметры поиска.
+UZ¦O‘quv nusxasida page=abc bo‘lganda nima chiqishini toping. Birinchi sahifa va saqlangan qidiruv parametrini kutadigan regressiya testi yozing.
+@@ press/test_page_input.py
+from django.test import TestCase
+from django.urls import reverse
+
+
+class PageInputTests(TestCase):
+    def test_invalid_page_keeps_query(self):
+        response = self.client.get(reverse("press:list"), {"page": "abc", "q": "Guide"})
+        self.assertEqual(response.status_code, 200)
+        self.assertEqual(response.context["page"].number, 1)
+        self.assertEqual(response.context["query"], "Guide")
+@@ 47 ¦ Доказательство для защиты ¦ Himoya uchun dalil
+RU¦Подготовьте короткий показ: гость не видит черновик, автор публикует его, гость видит ту же ссылку. Напишите тест этого перехода, чтобы повторить его в любой момент.
+UZ¦Qisqa ko‘rsatish tayyorlang: mehmon qoralamani ko‘rmaydi, muallif e’lon qiladi, mehmon shu havolani ko‘radi. O‘tishni istalgan vaqtda qaytarish uchun test yozing.
+@@ press/test_defense.py
+from django.contrib.auth import get_user_model
+from django.test import Client, TestCase
+from django.urls import reverse
+from .models import Story
+
+
+class DefenseTests(TestCase):
+    def test_same_url_after_publication(self):
+        guest = Client()
+        author = get_user_model().objects.create_user("alex")
+        story = Story.objects.create(title="Book", slug="book", body="Hello", author=author)
+        url = story.get_absolute_url()
+        self.assertEqual(guest.get(url).status_code, 404)
+        self.client.force_login(author)
+        self.assertRedirects(self.client.post(reverse("press:edit", args=["book"]), {
+            "title": "Book", "body": "Hello", "published": "on",
+        }), url)
+        self.assertContains(guest.get(url), "Book")

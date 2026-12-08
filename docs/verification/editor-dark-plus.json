@@ -1,0 +1,211 @@
+{
+  "background": "rgb(30, 30, 30)",
+  "tokens": [
+    {
+      "text": "# Student example",
+      "color": "rgb(106, 153, 85)"
+    },
+    {
+      "text": "class",
+      "color": "rgb(86, 156, 214)"
+    },
+    {
+      "text": "Student",
+      "color": "rgb(78, 201, 176)"
+    },
+    {
+      "text": "def",
+      "color": "rgb(86, 156, 214)"
+    },
+    {
+      "text": "__init__",
+      "color": "rgb(220, 220, 170)"
+    },
+    {
+      "text": "(",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "self",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": ",",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "name",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": ",",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "age",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": "=",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "20",
+      "color": "rgb(181, 206, 168)"
+    },
+    {
+      "text": ")",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "self",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": ".",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "name",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": "=",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "name",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": "self",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": ".",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "age",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": "=",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "age",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": "def",
+      "color": "rgb(86, 156, 214)"
+    },
+    {
+      "text": "greet",
+      "color": "rgb(220, 220, 170)"
+    },
+    {
+      "text": "(",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "self",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": ")",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "return",
+      "color": "rgb(197, 134, 192)"
+    },
+    {
+      "text": "\"Привет, \"",
+      "color": "rgb(206, 145, 120)"
+    },
+    {
+      "text": "+",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "self",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": ".",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "name",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": "student",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": "=",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "Student",
+      "color": "rgb(220, 220, 170)"
+    },
+    {
+      "text": "(",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "\"Мадина\"",
+      "color": "rgb(206, 145, 120)"
+    },
+    {
+      "text": ")",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "print",
+      "color": "rgb(220, 220, 170)"
+    },
+    {
+      "text": "(",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "(",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "student",
+      "color": "rgb(156, 220, 254)"
+    },
+    {
+      "text": ".",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": "greet",
+      "color": "rgb(220, 220, 170)"
+    },
+    {
+      "text": "(",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": ")",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": ")",
+      "color": "rgb(212, 212, 212)"
+    },
+    {
+      "text": ")",
+      "color": "rgb(212, 212, 212)"
+    }
+  ],
+  "errors": [],
+  "mobileOverflow": false
+}

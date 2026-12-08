@@ -1,0 +1,442 @@
+{
+  "htmlClosedByDefault": true,
+  "cssReferenceCount": 41,
+  "flexDisplay": "flex",
+  "pages": [
+    {
+      "slug": "html-task-document",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "html-task-article",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "html-task-navigation",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "html-task-paths",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "html-task-table",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "html-task-form",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-connect",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-selectors",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-colors",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-type",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-box",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-states",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-flex",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-position",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-responsive",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-project",
+      "language": "ru",
+      "width": 320,
+      "scroll": 320,
+      "checks": 4
+    },
+    {
+      "slug": "html-task-document",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "html-task-article",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "html-task-navigation",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "html-task-paths",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "html-task-table",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "html-task-form",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-connect",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-selectors",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-colors",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-type",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-box",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-states",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-flex",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-position",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-responsive",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 3
+    },
+    {
+      "slug": "css-task-project",
+      "language": "uz",
+      "width": 390,
+      "scroll": 390,
+      "checks": 4
+    }
+  ],
+  "editorUpdates": true,
+  "draftSurvivesLanguage": true,
+  "consoleErrors": [],
+  "cssReferencePreviews": [
+    {
+      "id": "ref-basics-rule",
+      "height": 151,
+      "viewport": 460
+    },
+    {
+      "id": "ref-basics-selectors",
+      "height": 113,
+      "viewport": 460
+    },
+    {
+      "id": "ref-basics-cascade",
+      "height": 18,
+      "viewport": 460
+    },
+    {
+      "id": "ref-color-color",
+      "height": 99,
+      "viewport": 460
+    },
+    {
+      "id": "ref-color-background",
+      "height": 159,
+      "viewport": 460
+    },
+    {
+      "id": "ref-color-image",
+      "height": 200,
+      "viewport": 460
+    },
+    {
+      "id": "ref-color-opacity",
+      "height": 159,
+      "viewport": 460
+    },
+    {
+      "id": "ref-text-family",
+      "height": 101,
+      "viewport": 460
+    },
+    {
+      "id": "ref-text-size",
+      "height": 107,
+      "viewport": 460
+    },
+    {
+      "id": "ref-text-weight",
+      "height": 99,
+      "viewport": 460
+    },
+    {
+      "id": "ref-text-line",
+      "height": 86,
+      "viewport": 460
+    },
+    {
+      "id": "ref-text-align",
+      "height": 159,
+      "viewport": 460
+    },
+    {
+      "id": "ref-text-decoration",
+      "height": 99,
+      "viewport": 460
+    },
+    {
+      "id": "ref-text-spacing",
+      "height": 99,
+      "viewport": 460
+    },
+    {
+      "id": "ref-box-width",
+      "height": 159,
+      "viewport": 460
+    },
+    {
+      "id": "ref-box-height",
+      "height": 172,
+      "viewport": 460
+    },
+    {
+      "id": "ref-box-padding",
+      "height": 171,
+      "viewport": 460
+    },
+    {
+      "id": "ref-box-margin",
+      "height": 151,
+      "viewport": 460
+    },
+    {
+      "id": "ref-box-sizing",
+      "height": 167,
+      "viewport": 460
+    },
+    {
+      "id": "ref-box-border",
+      "height": 97,
+      "viewport": 460
+    },
+    {
+      "id": "ref-box-radius",
+      "height": 163,
+      "viewport": 460
+    },
+    {
+      "id": "ref-box-shadow",
+      "height": 159,
+      "viewport": 460
+    },
+    {
+      "id": "ref-layout-display",
+      "height": 123,
+      "viewport": 460
+    },
+    {
+      "id": "ref-layout-overflow",
+      "height": 128,
+      "viewport": 460
+    },
+    {
+      "id": "ref-layout-position",
+      "height": 220,
+      "viewport": 460
+    },
+    {
+      "id": "ref-layout-z-index",
+      "height": 140,
+      "viewport": 460
+    },
+    {
+      "id": "ref-layout-float",
+      "height": 68,
+      "viewport": 460
+    },
+    {
+      "id": "ref-flex-display",
+      "height": 248,
+      "viewport": 460
+    },
+    {
+      "id": "ref-flex-direction",
+      "height": 248,
+      "viewport": 460
+    },
+    {
+      "id": "ref-flex-justify",
+      "height": 248,
+      "viewport": 460
+    },
+    {
+      "id": "ref-flex-align",
+      "height": 248,
+      "viewport": 460
+    },
+    {
+      "id": "ref-flex-gap",
+      "height": 248,
+      "viewport": 460
+    },
+    {
+      "id": "ref-flex-wrap",
+      "height": 248,
+      "viewport": 460
+    },
+    {
+      "id": "ref-flex-content",
+      "height": 328,
+      "viewport": 460
+    },
+    {
+      "id": "ref-flex-item",
+      "height": 248,
+      "viewport": 460
+    },
+    {
+      "id": "ref-layout-grid",
+      "height": 248,
+      "viewport": 460
+    },
+    {
+      "id": "ref-states-hover",
+      "height": 43,
+      "viewport": 460
+    },
+    {
+      "id": "ref-states-transition",
+      "height": 41,
+      "viewport": 460
+    },
+    {
+      "id": "ref-states-animation",
+      "height": 151,
+      "viewport": 460
+    },
+    {
+      "id": "ref-responsive-media",
+      "height": 248,
+      "viewport": 460
+    },
+    {
+      "id": "ref-responsive-units",
+      "height": 151,
+      "viewport": 460
+    }
+  ],
+  "cssReferenceMobileRUUZ320": true
+}

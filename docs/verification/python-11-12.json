@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-02",
+  "results": [
+    {
+      "number": 11,
+      "slug": "python-11-list-basics",
+      "checks": [
+        "all theory sections render",
+        "all optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    },
+    {
+      "number": 12,
+      "slug": "python-12-list-tools-tuples",
+      "checks": [
+        "all theory sections render",
+        "all optional pairs render",
+        "pairs closed on entry",
+        "code left / analysis right",
+        "five final checks",
+        "UZ320 no page overflow",
+        "mobile code above analysis",
+        "RU320 no page overflow",
+        "teacher first section",
+        "teacher next section"
+      ]
+    }
+  ],
+  "errors": []
+}

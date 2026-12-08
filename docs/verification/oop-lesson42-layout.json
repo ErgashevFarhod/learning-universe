@@ -1,0 +1,183 @@
+[
+  {
+    "lang": "ru",
+    "width": 1440,
+    "slug": "oop-class-instance",
+    "code": {
+      "x": 97,
+      "y": 137.3125,
+      "width": 643.359375
+    },
+    "analysis": {
+      "x": 783.546875,
+      "y": 137.3125,
+      "width": 559.4375
+    },
+    "sticky": "sticky",
+    "overflow": false,
+    "shell": 1320
+  },
+  {
+    "lang": "ru",
+    "width": 1440,
+    "slug": "oop-methods-state",
+    "code": {
+      "x": 97,
+      "y": 266.921875,
+      "width": 643.359375
+    },
+    "analysis": {
+      "x": 783.546875,
+      "y": 266.921875,
+      "width": 559.4375
+    },
+    "sticky": "sticky",
+    "overflow": false,
+    "shell": 1320
+  },
+  {
+    "lang": "ru",
+    "width": 1440,
+    "tasks": 4,
+    "hints": 1,
+    "checks": 4,
+    "blankEditors": 3
+  },
+  {
+    "lang": "ru",
+    "width": 320,
+    "slug": "oop-class-instance",
+    "code": {
+      "x": 46,
+      "y": -260.96875,
+      "width": 228
+    },
+    "analysis": {
+      "x": 46,
+      "y": 119.625,
+      "width": 228
+    },
+    "sticky": "static",
+    "overflow": false,
+    "shell": 266
+  },
+  {
+    "lang": "ru",
+    "width": 320,
+    "slug": "oop-methods-state",
+    "code": {
+      "x": 46,
+      "y": -100.171875,
+      "width": 228
+    },
+    "analysis": {
+      "x": 46,
+      "y": 508.1875,
+      "width": 228
+    },
+    "sticky": "static",
+    "overflow": false,
+    "shell": 266
+  },
+  {
+    "lang": "ru",
+    "width": 320,
+    "tasks": 4,
+    "hints": 1,
+    "checks": 4,
+    "blankEditors": 3
+  },
+  {
+    "lang": "uz",
+    "width": 1440,
+    "slug": "oop-class-instance",
+    "code": {
+      "x": 97,
+      "y": 169.578125,
+      "width": 643.359375
+    },
+    "analysis": {
+      "x": 783.546875,
+      "y": 169.578125,
+      "width": 559.4375
+    },
+    "sticky": "sticky",
+    "overflow": false,
+    "shell": 1320
+  },
+  {
+    "lang": "uz",
+    "width": 1440,
+    "slug": "oop-methods-state",
+    "code": {
+      "x": 97,
+      "y": 266.921875,
+      "width": 643.359375
+    },
+    "analysis": {
+      "x": 783.546875,
+      "y": 266.921875,
+      "width": 559.4375
+    },
+    "sticky": "sticky",
+    "overflow": false,
+    "shell": 1320
+  },
+  {
+    "lang": "uz",
+    "width": 1440,
+    "tasks": 4,
+    "hints": 1,
+    "checks": 4,
+    "blankEditors": 3
+  },
+  {
+    "lang": "uz",
+    "width": 320,
+    "slug": "oop-class-instance",
+    "code": {
+      "x": 46,
+      "y": -178.1875,
+      "width": 228
+    },
+    "analysis": {
+      "x": 46,
+      "y": 202.40625,
+      "width": 228
+    },
+    "sticky": "static",
+    "overflow": false,
+    "shell": 266
+  },
+  {
+    "lang": "uz",
+    "width": 320,
+    "slug": "oop-methods-state",
+    "code": {
+      "x": 46,
+      "y": -72.234375,
+      "width": 228
+    },
+    "analysis": {
+      "x": 46,
+      "y": 536.125,
+      "width": 228
+    },
+    "sticky": "static",
+    "overflow": false,
+    "shell": 266
+  },
+  {
+    "lang": "uz",
+    "width": 320,
+    "tasks": 4,
+    "hints": 1,
+    "checks": 4,
+    "blankEditors": 3
+  },
+  {
+    "teacherReveal": true,
+    "pythonExecution": "1",
+    "errors": []
+  }
+]
